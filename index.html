@@ -1,0 +1,3849 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AHMED MHAIMEED ALSABRI</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="/avatar.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper-base: #f6efe4;
+      --paper-card: #fffdf8;
+      --paper-tint: #eadcc8;
+      --ink-deep: #1a1d2e;
+      --ink-muted: #4d5068;
+      --gold: #c6922c;
+      --gold-bright: #e8c675;
+      --gold-dark: #8c6216;
+      --brown: #2c3558;
+      --brown-deep: #141b33;
+      --crimson: #253561;
+      --crimson-deep: #141b33;
+      --border: #dccab2;
+      --shadow-soft: 0 14px 34px rgba(20, 27, 51, 0.09);
+      --shadow-rich: 0 26px 54px rgba(20, 27, 51, 0.18);
+      --radius: 16px;
+      --mouse-x: 50%;
+      --mouse-y: 35%;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Tajawal", sans-serif;
+      background-color: var(--paper-base);
+      color: var(--ink-deep);
+      line-height: 1.85;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* خلفية إبداعية حية تتفاعل مع حركة المؤشر والزمن */
+    .artistic-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at var(--mouse-x) var(--mouse-y), rgba(232, 198, 117, 0.24), transparent 34%),
+        radial-gradient(circle at 15% 15%, rgba(198, 146, 44, 0.16), transparent 42%),
+        radial-gradient(circle at 85% 25%, rgba(37, 53, 97, 0.11), transparent 44%),
+        radial-gradient(circle at 50% 88%, rgba(86, 55, 39, 0.11), transparent 48%),
+        linear-gradient(180deg, #f8f2e8 0%, #f1e5d3 50%, #f6efe4 100%);
+    }
+
+    .artistic-pattern {
+      position: fixed;
+      inset: -80px;
+      z-index: -2;
+      pointer-events: none;
+      opacity: 0.45;
+      background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23b58938' stroke-width='0.7' stroke-opacity='0.35'%3E%3Cpath d='M60 0L74 46L120 60L74 74L60 120L46 74L0 60L46 46Z'/%3E%3Ccircle cx='60' cy='60' r='22'/%3E%3Ccircle cx='60' cy='60' r='44' stroke-dasharray='3 4'/%3E%3Cpath d='M0 0L24 24M120 0L96 24M0 120L24 96M120 120L96 96'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 120px 120px;
+      animation: driftPattern 48s linear infinite;
+    }
+
+    @keyframes driftPattern {
+      0% { transform: translate(0, 0) rotate(0deg); }
+      50% { transform: translate(45px, 35px) rotate(1deg); }
+      100% { transform: translate(0, 0) rotate(0deg); }
+    }
+
+    /* هالة ضوئية عائمة متحركة في الخلفية */
+    .ambient-orbs {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(48px);
+      opacity: 0.35;
+      animation: orbFloat 16s ease-in-out infinite alternate;
+    }
+
+    .orb-1 {
+      width: 340px;
+      height: 340px;
+      background: rgba(198, 146, 44, 0.35);
+      top: 8%;
+      right: 6%;
+    }
+
+    .orb-2 {
+      width: 290px;
+      height: 290px;
+      background: rgba(37, 53, 97, 0.22);
+      bottom: 12%;
+      left: 8%;
+      animation-delay: -6s;
+    }
+
+    @keyframes orbFloat {
+      0% { transform: translate(0px, 0px) scale(1); }
+      100% { transform: translate(-28px, 32px) scale(1.12); }
+    }
+
+    .floating-motifs {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .motif {
+      position: absolute;
+      color: rgba(198, 146, 44, 0.28);
+      font-family: "Amiri", serif;
+      animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(105vh) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.95; }
+      85% { opacity: 0.95; }
+      100% { transform: translateY(-12vh) rotate(360deg); opacity: 0; }
+    }
+
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 4px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--crimson), var(--gold), var(--gold-bright));
+      z-index: 140;
+      transition: width 0.1s linear;
+    }
+
+    /* أزرار الصعود والنزول الجانبية الثابتة على جانب الشاشة */
+    .side-elevator {
+      position: fixed;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 95;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: rgba(255, 253, 248, 0.88);
+      backdrop-filter: blur(10px);
+      padding: 8px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 12px 28px rgba(20, 27, 51, 0.16);
+    }
+
+    .elevator-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid rgba(198, 146, 44, 0.45);
+      background: linear-gradient(145deg, var(--brown-deep), var(--crimson));
+      color: var(--gold-bright);
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+    }
+
+    .elevator-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 16px rgba(37, 53, 97, 0.3);
+    }
+
+    h1, h2, h3, .serif {
+      font-family: "Amiri", serif;
+      line-height: 1.35;
+    }
+
+    .container {
+      width: min(1200px, 92%);
+      margin: 0 auto;
+    }
+
+    header.topbar {
+      position: sticky;
+      top: 0;
+      z-index: 70;
+      background: rgba(246, 239, 228, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(198, 146, 44, 0.35);
+      box-shadow: 0 4px 20px rgba(20, 27, 51, 0.05);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 0;
+      gap: 16px;
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--ink-deep);
+    }
+
+    .brand-seal {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      background: linear-gradient(145deg, var(--brown-deep), var(--crimson));
+      color: var(--gold-bright);
+      display: grid;
+      place-items: center;
+      font-family: "Amiri", serif;
+      font-size: 1.5rem;
+      border: 1.5px solid var(--gold);
+      box-shadow: inset 0 0 0 2px rgba(232, 198, 117, 0.22), 0 8px 18px rgba(20, 27, 51, 0.2);
+      animation: sealPulse 4s ease-in-out infinite;
+    }
+
+    @keyframes sealPulse {
+      0%, 100% { transform: rotate(-2deg) scale(1); }
+      50% { transform: rotate(2deg) scale(1.04); }
+    }
+
+    .brand-title-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: "Amiri", serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--heading);
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--gold-dark);
+      font-weight: 700;
+    }
+
+    .topbar-left-group {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    nav.nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav.nav-links a {
+      position: relative;
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 4px 0;
+      transition: color 0.25s ease;
+    }
+
+    nav.nav-links a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 0%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--crimson));
+      transition: width 0.3s ease;
+    }
+
+    nav.nav-links a:hover {
+      color: var(--accent);
+    }
+
+    nav.nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .gear-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      background: var(--paper-card);
+      color: var(--heading);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(20, 27, 51, 0.08);
+      transition: transform 0.35s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .gear-btn:hover {
+      transform: rotate(60deg);
+      background: var(--brown-deep);
+      color: var(--gold-bright);
+    }
+
+    .gear-btn.unlocked {
+      background: linear-gradient(135deg, var(--crimson), var(--crimson-deep));
+      color: var(--gold-bright);
+      border-color: var(--gold-bright);
+    }
+
+    .edit-mode-bar {
+      display: none;
+      background: linear-gradient(90deg, var(--brown-deep), var(--crimson-deep));
+      color: #fffdf9;
+      padding: 10px 0;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .edit-mode-bar.active {
+      display: block;
+    }
+
+    .edit-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .hero {
+      position: relative;
+      padding: 68px 0 60px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, rgba(198, 146, 44, 0.18), rgba(37, 53, 97, 0.08));
+      color: var(--heading);
+      border: 1px solid rgba(198, 146, 44, 0.55);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero-badge::before {
+      content: "✦";
+      color: var(--accent);
+      animation: spinSlow 9s linear infinite;
+      display: inline-block;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.45rem, 4.5vw, 3.7rem);
+      color: var(--heading);
+      margin-bottom: 16px;
+      text-shadow: 0 2px 14px rgba(198, 146, 44, 0.18);
+    }
+
+    .hero-lead {
+      font-size: 1.15rem;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+      max-width: 60ch;
+    }
+
+    .hero-quote-strip {
+      background: rgba(255, 253, 248, 0.86);
+      border-right: 4px solid var(--gold);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+      padding: 14px 18px;
+      border-radius: 12px;
+      margin-bottom: 28px;
+      font-family: "Amiri", serif;
+      font-size: 1.2rem;
+      color: var(--heading);
+      box-shadow: 0 8px 20px rgba(20, 27, 51, 0.04);
+      animation: quoteGlow 5s ease-in-out infinite alternate;
+    }
+
+    @keyframes quoteGlow {
+      0% { border-right-color: var(--gold); }
+      100% { border-right-color: var(--crimson); }
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-family: "Tajawal", sans-serif;
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    }
+
+    .btn-sm {
+      padding: 8px 15px;
+      font-size: 0.86rem;
+      border-radius: 10px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--crimson), var(--crimson-deep));
+      color: #fffdf9;
+      box-shadow: 0 10px 24px rgba(37, 53, 97, 0.24);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(37, 53, 97, 0.34);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #fffdf9;
+      box-shadow: 0 10px 22px rgba(140, 98, 22, 0.22);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: var(--paper-card);
+      color: var(--heading);
+      border: 1.5px solid var(--gold);
+    }
+
+    .btn-outline:hover {
+      background: var(--paper-tint);
+      transform: translateY(-2px);
+    }
+
+    .classic-portrait-wrap {
+      position: relative;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    .classic-portrait-glow {
+      position: absolute;
+      inset: -16px;
+      border-radius: 28px;
+      background: radial-gradient(circle, rgba(198, 146, 44, 0.36), transparent 72%);
+      filter: blur(14px);
+      z-index: 0;
+      animation: glowBreath 5s ease-in-out infinite alternate;
+    }
+
+    @keyframes glowBreath {
+      0% { opacity: 0.72; transform: scale(0.98); }
+      100% { opacity: 1; transform: scale(1.04); }
+    }
+
+    .classic-frame {
+      position: relative;
+      z-index: 1;
+      background: linear-gradient(145deg, #fffdf8, #efe3d0);
+      padding: 14px;
+      border-radius: 22px;
+      border: 2px solid var(--gold);
+      box-shadow:
+        0 0 0 5px var(--paper-card),
+        0 0 0 6px rgba(37, 53, 97, 0.35),
+        var(--shadow-rich);
+      transition: transform 0.35s ease;
+    }
+
+    .classic-frame:hover {
+      transform: translateY(-5px);
+    }
+
+    .corner-ornament {
+      position: absolute;
+      width: 26px;
+      height: 26px;
+      border-color: var(--crimson);
+      border-style: solid;
+      z-index: 3;
+      pointer-events: none;
+    }
+    .corner-tr { top: 6px; right: 6px; border-width: 2.5px 2.5px 0 0; border-top-right-radius: 10px; }
+    .corner-tl { top: 6px; left: 6px; border-width: 2.5px 0 0 2.5px; border-top-left-radius: 10px; }
+    .corner-br { bottom: 6px; right: 6px; border-width: 0 2.5px 2.5px 0; border-bottom-right-radius: 10px; }
+    .corner-bl { bottom: 6px; left: 6px; border-width: 0 0 2.5px 2.5px; border-bottom-left-radius: 10px; }
+
+    .portrait-crop {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 4.4;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(140, 98, 22, 0.45);
+      background: #e5c678;
+    }
+
+    .portrait-crop img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      transform: scale(1.24);
+      transform-origin: center 26%;
+      transition: transform 0.6s ease;
+      display: block;
+    }
+
+    .classic-frame:hover .portrait-crop img {
+      transform: scale(1.29);
+    }
+
+    .portrait-plate {
+      margin-top: 12px;
+      padding: 8px 14px;
+      background: linear-gradient(90deg, var(--brown-deep), var(--crimson), var(--brown-deep));
+      color: var(--gold-bright);
+      border-radius: 10px;
+      text-align: center;
+      font-family: "Amiri", serif;
+      font-size: 1.22rem;
+      font-weight: 700;
+      border: 1px solid rgba(232, 198, 117, 0.4);
+    }
+
+    .ornament-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 0 auto;
+      color: var(--gold-dark);
+      font-size: 1.15rem;
+    }
+
+    .ornament-divider::before,
+    .ornament-divider::after {
+      content: "";
+      height: 1px;
+      width: 120px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    section.block {
+      padding: 68px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 3.4vw, 2.75rem);
+      color: var(--heading);
+      margin-bottom: 8px;
+    }
+
+    .section-head p {
+      color: var(--ink-muted);
+      max-width: 56ch;
+      margin: 0 auto 14px;
+      font-size: 1.04rem;
+    }
+
+    .about-card {
+      position: relative;
+      background: var(--paper-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: var(--shadow-soft);
+      overflow: hidden;
+    }
+
+    .about-card::before {
+      content: "❝";
+      position: absolute;
+      top: -10px;
+      left: 24px;
+      font-family: "Amiri", serif;
+      font-size: 7rem;
+      color: rgba(198, 146, 44, 0.12);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .about-text {
+      font-size: 1.12rem;
+      color: var(--ink-deep);
+      margin-bottom: 26px;
+    }
+
+    .about-text p {
+      margin-bottom: 14px;
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .highlight-box {
+      background: linear-gradient(145deg, var(--paper-base), var(--paper-card));
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 14px;
+      padding: 18px 20px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .highlight-box:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .highlight-box strong {
+      display: block;
+      color: var(--accent);
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .highlight-box span {
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+    }
+
+    .library-controls {
+      background: var(--paper-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .controls-top {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 340px;
+    }
+
+    .search-wrap input {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--paper-base);
+      color: var(--ink-deep);
+      font-family: "Tajawal", sans-serif;
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .search-wrap input:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 4px rgba(198, 146, 44, 0.14);
+    }
+
+    .books-counter {
+      font-weight: 700;
+      color: var(--heading);
+      background: linear-gradient(135deg, rgba(198, 146, 44, 0.18), rgba(234, 220, 200, 0.6));
+      border: 1px solid rgba(198, 146, 44, 0.4);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+    }
+
+    .categories-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .cat-btn {
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--paper-base);
+      color: var(--ink-muted);
+      font-family: "Tajawal", sans-serif;
+      font-weight: 700;
+      font-size: 0.93rem;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .cat-btn:hover {
+      border-color: var(--gold);
+      color: var(--heading);
+      transform: translateY(-1px);
+    }
+
+    .cat-btn.active {
+      background: linear-gradient(135deg, var(--brown-deep), var(--crimson));
+      color: #fffdf9;
+      border-color: var(--crimson);
+      box-shadow: 0 6px 16px rgba(37, 53, 97, 0.22);
+    }
+
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 28px;
+    }
+
+    .book-card {
+      position: relative;
+      background: var(--paper-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+      opacity: 0;
+      transform: translateY(22px);
+    }
+
+    .book-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .book-card:hover {
+      transform: translateY(-9px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-rich);
+    }
+
+    .book-cover-box {
+      position: relative;
+      background: var(--paper-tint);
+      aspect-ratio: 3 / 4.15;
+      overflow: hidden;
+    }
+
+    .book-cover-box::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent 30%, rgba(255, 253, 248, 0.36) 50%, transparent 70%);
+      transform: translateX(120%);
+      transition: transform 0.75s ease;
+      pointer-events: none;
+    }
+
+    .book-card:hover .book-cover-box::after {
+      transform: translateX(-120%);
+    }
+
+    .book-cover-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .book-card:hover .book-cover-box img {
+      transform: scale(1.045);
+    }
+
+    .book-cat-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 2;
+      background: rgba(20, 27, 51, 0.9);
+      color: var(--gold-bright);
+      border: 1px solid rgba(232, 198, 117, 0.35);
+      padding: 4px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      backdrop-filter: blur(4px);
+    }
+
+    .card-edit-overlay {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 4;
+      display: none;
+      gap: 6px;
+    }
+
+    body.edit-unlocked .card-edit-overlay {
+      display: flex;
+    }
+
+    .card-mini-btn {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-bright);
+      background: rgba(20, 27, 51, 0.94);
+      color: var(--gold-bright);
+      font-family: "Tajawal", sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .card-mini-btn.del {
+      background: rgba(37, 53, 97, 0.94);
+      color: #fffdf9;
+    }
+
+    .book-body {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .book-title {
+      font-family: "Amiri", serif;
+      font-size: 1.44rem;
+      font-weight: 700;
+      color: var(--heading);
+    }
+
+    .book-meta {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .book-desc {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      flex: 1;
+    }
+
+    .book-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 6px;
+      flex-wrap: wrap;
+    }
+
+    .book-btn {
+      flex: 1 1 auto;
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-family: "Tajawal", sans-serif;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .book-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .book-btn-preview {
+      background: var(--gold);
+      color: #fffdf9;
+    }
+
+    .book-btn-download {
+      background: var(--crimson);
+      color: #fffdf9;
+    }
+
+    .book-btn-pending {
+      background: var(--paper-base);
+      color: var(--ink-muted);
+      border: 1px dashed var(--border);
+    }
+
+    .book-btn-details {
+      background: transparent;
+      color: var(--heading);
+      border: 1px solid var(--border);
+    }
+
+    .book-btn-details:hover {
+      background: var(--paper-base);
+    }
+
+    .contact-card {
+      background: var(--paper-card);
+      border: 1px solid var(--border);
+      border-right: 5px solid var(--gold);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .social-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--paper-base);
+      border: 1px solid var(--border);
+      color: var(--heading);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+    }
+
+    .social-pill:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      background: var(--paper-tint);
+    }
+
+    .social-icon-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--brown-deep), var(--crimson));
+      color: var(--gold-bright);
+      display: grid;
+      place-items: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+
+    .admin-only {
+      display: none !important;
+    }
+
+    body.edit-unlocked .admin-only {
+      display: inline-flex !important;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(33, 22, 18, 0.74);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 160;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      animation: fadeIn 0.22s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .modal-box {
+      background: var(--paper-card);
+      border: 1.5px solid var(--gold);
+      border-radius: 20px;
+      width: min(920px, 100%);
+      max-height: 92vh;
+      overflow-y: auto;
+      padding: 24px 28px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+      position: relative;
+      transition: all 0.25s ease;
+    }
+
+    .modal-box.small-box {
+      width: min(440px, 100%);
+    }
+
+    .modal-box.reader-mode {
+      width: min(1080px, 100%);
+      height: 92vh;
+      display: flex;
+      flex-direction: column;
+      padding: 16px 20px;
+    }
+
+    .modal-box.reader-fullscreen {
+      width: 100vw;
+      height: 100vh;
+      max-height: 100vh;
+      border-radius: 0;
+      padding: 14px 18px;
+    }
+
+    .modal-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .modal-close {
+      background: var(--paper-tint);
+      color: var(--heading);
+      border: 1px solid var(--border);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-grid;
+      place-items: center;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .modal-close:hover {
+      background: var(--crimson);
+      color: #fffdf9;
+    }
+
+    .modal-title {
+      font-family: "Amiri", serif;
+      font-size: 2rem;
+      color: var(--heading);
+      margin-bottom: 10px;
+    }
+
+    .meta-chips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+
+    .meta-chip {
+      background: var(--paper-base);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .meta-chip small {
+      display: block;
+      color: var(--ink-muted);
+      font-size: 0.78rem;
+      margin-bottom: 2px;
+    }
+
+    .meta-chip strong {
+      color: var(--heading);
+      font-size: 0.95rem;
+      word-break: break-word;
+    }
+
+    .modal-desc-box {
+      background: var(--paper-base);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 16px 18px;
+      white-space: pre-line;
+      color: var(--ink-deep);
+      font-size: 1.02rem;
+      margin-bottom: 20px;
+    }
+
+    .reader-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .reader-frame {
+      width: 100%;
+      flex: 1;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-top: 10px;
+      background: #2b211c;
+    }
+
+    .admin-form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field-group label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--heading);
+    }
+
+    .field-group input,
+    .field-group textarea {
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--paper-base);
+      color: var(--ink-deep);
+      font-family: "Tajawal", sans-serif;
+      font-size: 0.94rem;
+    }
+
+    .cover-picker-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--paper-base);
+      border: 1.5px dashed var(--gold);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .cover-picker-thumb {
+      width: 64px;
+      height: 86px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      background: var(--paper-tint);
+    }
+
+    .admin-list-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--paper-base);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    footer.site-footer {
+      background: linear-gradient(135deg, var(--brown-deep), #0c1122);
+      color: var(--paper-base);
+      padding: 32px 0;
+      text-align: center;
+      font-size: 0.98rem;
+      border-top: 2px solid var(--gold);
+    }
+
+    footer.site-footer span {
+      color: var(--gold-bright);
+      font-weight: 700;
+    }
+
+    @media (max-width: 880px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero-actions {
+        justify-content: center;
+      }
+      .hero-quote-strip {
+        text-align: right;
+      }
+      .side-elevator {
+        left: 8px;
+        gap: 6px;
+        padding: 5px;
+      }
+      .elevator-btn {
+        width: 34px;
+        height: 34px;
+        font-size: 0.88rem;
+      }
+    }
+
+    /* ═════════════════════ الطبقة الإبداعية ═════════════════════ */
+    :root{--heading:#141b33;--accent:#253561;--sky1:#bfe0ee;--sky2:#f3ead8;--sky3:#f6efe4;--glass:rgba(255,253,248,.78)}
+    body[data-sky="dawn"]{--sky1:#c9b6e4;--sky2:#ffd9c2;--sky3:#fbefe0}
+    body[data-sky="day"]{--sky1:#a9d8f0;--sky2:#eaf3ec;--sky3:#f6efe4}
+    body[data-sky="dusk"]{--sky1:#c7a4c4;--sky2:#ffc491;--sky3:#f9ead8;--ink-muted:#46322a}
+    body[data-sky="night"]{--sky1:#070a1f;--sky2:#1a1740;--sky3:#150f22;
+      --paper-base:#1b1530;--paper-card:#241c3a;--paper-tint:#332850;--ink-deep:#f3ead9;--ink-muted:#c3b6d4;
+      --border:#463867;--heading:#f1d48f;--accent:#ff9f8f;--glass:rgba(36,28,58,.76);
+      --shadow-soft:0 14px 34px rgba(0,0,0,.35);--shadow-rich:0 26px 54px rgba(0,0,0,.55)}
+    body{background:var(--sky3);color:var(--ink-deep);transition:background-color 1s,color .6s}
+    .artistic-bg{z-index:-6;background:
+      radial-gradient(circle at var(--mouse-x) var(--mouse-y),rgba(232,198,117,.2),transparent 30%),
+      linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 52%,var(--sky3) 100%)}
+    .artistic-pattern{z-index:-5;opacity:.25}
+    .ambient-orbs{z-index:-5}.floating-motifs{z-index:-4}
+    #skyBack,#skyFront{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+    #skyBack{z-index:-3}#skyFront{z-index:65}
+    header.topbar{background:var(--glass)}
+    .brand-name{color:var(--heading)}
+    body[data-sky="night"] .brand-sub,body[data-sky="night"] .section-head p,body[data-sky="night"] .ornament-divider{color:#e3c987}
+    .hero-quote-strip,.side-elevator{background:var(--glass)}
+    body[data-sky="night"] .classic-frame{background:linear-gradient(145deg,#2e2449,#1d1632)}
+    .about-card,.contact-card,.library-controls,.book-card,.modal-box{background-color:var(--paper-card)}
+    section.block{position:relative}
+    .sort-select,.msg-box{font-family:"Tajawal",sans-serif;background:var(--paper-base);color:var(--ink-deep);border:1.5px solid var(--border);border-radius:12px;padding:10px 14px;font-size:.95rem}
+    .field-group input,.field-group textarea{color:var(--ink-deep)}
+
+    /* ═══ افتتاحية الموشن جرافيك ═══ */
+    #intro{position:fixed;inset:0;z-index:300;overflow:hidden;animation:introSafe .1s 11s forwards}
+    @keyframes introSafe{to{opacity:0;visibility:hidden}}
+    #intro.gone{display:none}
+    .in-bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,#4a1c22,#1a0b14 55%,#07050d)}
+    .in-rays{position:absolute;left:50%;top:42%;width:180vmax;height:180vmax;translate:-50% -50%;border-radius:50%;opacity:0;background:repeating-conic-gradient(rgba(232,198,117,.09) 0 5deg,transparent 5deg 15deg);-webkit-mask:radial-gradient(circle,#000,transparent 55%);mask:radial-gradient(circle,#000,transparent 55%)}
+    .in-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;padding:16px;text-align:center}
+    .in-photo{position:relative;width:min(250px,56vw,36vh);aspect-ratio:1;opacity:0}
+    .in-face{position:absolute;inset:0;border-radius:50%;overflow:hidden;border:3px solid #e8c675;box-shadow:0 0 50px rgba(232,198,117,.55);background:linear-gradient(145deg,#141b33,#253561)}
+    .in-face span{position:absolute;inset:0;display:grid;place-items:center;font:700 6rem "Amiri",serif;color:#e8c675}
+    .in-face img{position:relative;width:100%;height:100%;object-fit:cover;object-position:center 22%;transform:scale(1.24);transform-origin:center 26%;display:block}
+    .in-photo svg{position:absolute;inset:-22%;width:144%;height:144%;overflow:visible}
+    .in-photo svg *{fill:none;stroke:#e8c675;stroke-width:.6;transform-origin:50px 50px}
+    .in-photo .r1{stroke-dasharray:290;stroke-dashoffset:290}
+    .in-photo .r2{stroke-dasharray:1 4;stroke-width:1.2}
+    .in-ring{position:absolute;inset:0;border-radius:50%;border:2px solid #e8c675;opacity:0}
+    .in-name{font:700 clamp(2rem,7vw,3.8rem)/1.7 "Amiri",serif;color:transparent;background:linear-gradient(100deg,#e8c675 35%,#fffbe8 50%,#e8c675 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;opacity:0}
+    .in-sub{font:700 clamp(1rem,3.5vw,1.3rem) "Amiri",serif;color:#f3dfb2;opacity:0;margin-top:-26px}
+    .in-skip{position:absolute;bottom:18px;left:50%;translate:-50% 0;background:none;border:1px solid #e8c67566;color:#e8c675;border-radius:99px;padding:6px 18px;font:700 .85rem "Tajawal",sans-serif;cursor:pointer}
+    #intro.play .in-rays{animation:inFade 1.2s forwards,spinSlow 30s linear infinite}
+    #intro.play .in-photo{animation:inPop 1s cubic-bezier(.2,1.4,.4,1) forwards,beat 1.15s 1.1s ease-in-out infinite}
+    #intro.play .r1{animation:draw 1.5s .2s forwards}
+    #intro.play .r2{animation:spinSlow 14s linear infinite}
+    #intro.play .in-ring{animation:ringOut 2.3s 1.1s ease-out infinite}
+    #intro.play .in-ring+.in-ring{animation-delay:1.68s}
+    #intro.play .in-name{animation:inWipe 1.1s .8s forwards,shine 2.6s 1.6s linear infinite}
+    #intro.play .in-sub{animation:inUp .8s 1.6s forwards}
+    @keyframes inFade{to{opacity:1}}
+    @keyframes inPop{from{opacity:0;scale:.2;rotate:-35deg}to{opacity:1;scale:1;rotate:0deg}}
+    @keyframes beat{0%,40%,100%{transform:scale(1)}12%{transform:scale(1.075)}22%{transform:scale(1)}30%{transform:scale(1.045)}}
+    @keyframes ringOut{0%{opacity:.8;scale:1}100%{opacity:0;scale:2.1}}
+    @keyframes inWipe{0%{opacity:1;clip-path:inset(-20% 0 -20% 100%)}100%{opacity:1;clip-path:inset(-20% 0 -20% 0)}}
+    @keyframes inUp{from{opacity:0;translate:0 22px}to{opacity:1;translate:0 0}}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes rise{from{opacity:0;transform:translateY(18px)}}
+
+    /* الواجهة */
+    .hero{padding:60px 0 250px;overflow:hidden;border-bottom:0}
+    .hero-grid{position:relative;z-index:2}
+    .hero h1{font-family:"Amiri",serif;background:linear-gradient(100deg,var(--heading) 30%,#d9a537 48%,var(--accent) 60%,var(--heading) 78%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;line-height:1.6;animation:shine 7s linear infinite}
+    @keyframes shine{from{background-position:120% 0}to{background-position:-130% 0}}
+    .roles{font:700 1.5rem "Amiri",serif;color:var(--accent);min-height:2.4em}
+    .roles i{display:inline-block;width:2px;height:1.1em;background:currentColor;vertical-align:middle;margin-inline-start:4px;animation:blink .8s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    #landscape{position:absolute;bottom:0;left:0;width:100%;height:260px;z-index:1;cursor:pointer;display:block}
+    .sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}
+    @keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+    .wave{animation:wave 7s linear infinite}
+    @keyframes wave{to{transform:translateX(-120px)}}
+    .boat{animation:sail 46s -26s linear infinite}
+    @keyframes sail{from{transform:translateX(1500px)}to{transform:translateX(-240px)}}
+    .bob{animation:bob 2.6s ease-in-out infinite alternate}
+    @keyframes bob{to{transform:translateY(4px)}}
+    .hint{position:absolute;z-index:3;bottom:10px;right:50%;transform:translateX(50%);background:rgba(20,10,8,.55);color:#fff3d6;padding:4px 14px;border-radius:99px;font-size:.8rem;white-space:nowrap;pointer-events:none}
+    .classic-portrait-wrap{transform-style:preserve-3d;transition:transform .2s}
+    .halo{position:absolute;inset:-52px;z-index:0;animation:spinSlow 60s linear infinite;opacity:.55;pointer-events:none}
+    .halo *{fill:none;stroke:var(--gold);stroke-width:.5}
+    .portrait-crop .mono{position:absolute;inset:0;display:grid;place-items:center;font:700 8rem "Amiri",serif;color:#e8c675;background:linear-gradient(145deg,#141b33,#253561)}
+    .portrait-crop img{position:relative;z-index:1}
+
+    /* شريط الأقوال */
+    .ticker{overflow:hidden;background:linear-gradient(90deg,#141b33,#253561,#141b33);color:#f3d891;border-block:2px solid var(--gold);padding:10px 0;font:700 1.15rem "Amiri",serif;direction:ltr}
+    .ticker div{display:flex;width:max-content;animation:tick 40s linear infinite}
+    .ticker span{padding:0 30px;white-space:nowrap;direction:rtl}
+    @keyframes tick{to{transform:translateX(-50%)}}
+
+    /* العدادات وبطاقة الحكمة */
+    .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:26px}
+    .stat{background:var(--glass);border:1px solid var(--border);border-radius:100px 100px 18px 18px;text-align:center;padding:30px 12px 18px;box-shadow:var(--shadow-soft)}
+    .stat b{display:block;font:700 2.8rem "Amiri",serif;color:var(--accent);line-height:1.2}
+    .wisdom{margin-top:26px;perspective:1200px;cursor:pointer;border:0;background:none;width:100%;display:block;font-family:inherit}
+    .wisdom .inner{background:linear-gradient(135deg,#2c1a45,#6d1d2b);color:#fdeec4;border:2px solid var(--gold);border-radius:22px;padding:34px 24px;box-shadow:var(--shadow-rich);transition:transform .45s}
+    .wisdom.flip .inner{transform:rotateX(90deg)}
+    .wisdom q{display:block;font:700 clamp(1.3rem,3vw,2rem)/1.9 "Amiri",serif}
+    .wisdom small{opacity:.8}
+
+    /* كوكبة المعارف */
+    .orbit{position:relative;width:min(440px,100%);aspect-ratio:1;margin:36px auto 0}
+    .orbit svg{position:absolute;inset:0}
+    .orbit .node,.orbit .core{position:absolute;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;border:2px solid var(--gold)}
+    .orbit .core{left:50%;top:50%;width:96px;height:96px;background:linear-gradient(145deg,#141b33,#253561);color:#e8c675;font:700 1.5rem "Amiri",serif}
+    .orbit .node{width:78px;height:78px;background:var(--paper-card);color:var(--heading);font:700 .92rem "Tajawal",sans-serif;cursor:pointer;box-shadow:var(--shadow-soft);transition:background-color .25s,color .25s,scale .25s}
+    .orbit .node:hover,.orbit .node:focus-visible{background:var(--gold);color:#fff;scale:1.15}
+
+    .reveal{opacity:0;translate:0 40px;transition:opacity .8s,translate .8s}
+    .reveal.in{opacity:1;translate:0 0}
+
+    /* المكتبة */
+    .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    .book-card.visible{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+    .book-card.visible:hover{transform:perspective(900px) translateY(-9px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+    .book-card>.glare{position:absolute;inset:0;pointer-events:none;z-index:3;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,240,190,.28),transparent 45%)}
+    .book-card:hover>.glare{opacity:1}
+    .fav{position:absolute;bottom:10px;left:10px;z-index:4;width:40px;height:40px;border-radius:50%;border:1px solid var(--gold-bright);background:rgba(30,16,12,.8);color:#fff;font-size:1.3rem;cursor:pointer}
+    .fav.on{color:#ff6b7d;animation:pop .45s}
+    @keyframes pop{50%{scale:1.4}}
+    .gen-cover{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:26px;text-align:center;color:#f6dc98;background:linear-gradient(150deg,hsl(var(--h) 48% 28%),hsl(var(--h) 55% 13%))}
+    .gen-cover::before{content:"";position:absolute;inset:12px;border:2px double #d8b45c;border-radius:10px}
+    .gen-cover b{font:700 1.7rem/1.6 "Amiri",serif}
+    .shelf{display:flex;flex-wrap:wrap;align-items:flex-end;gap:5px 5px;padding:20px 16px 0;border-radius:16px;border:8px solid #4a2a18;background:repeating-linear-gradient(180deg,#2a170d 0 262px,#8a5a30 262px 272px,#3d2213 272px 280px);min-height:296px;row-gap:28px;align-content:flex-start;padding-bottom:18px;box-shadow:var(--shadow-rich)}
+    .spine{height:calc(232px + var(--d)*1px);width:calc(46px + var(--w)*1px);border:0;border-radius:6px 6px 2px 2px;cursor:pointer;color:#fbe7b0;writing-mode:vertical-rl;font:700 1rem "Amiri",serif;padding:14px 4px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;background:linear-gradient(90deg,hsl(var(--h) 55% 18%),hsl(var(--h) 52% 36%) 40%,hsl(var(--h) 55% 20%));box-shadow:inset 0 14px 0 -9px #d9b45a,inset 0 -14px 0 -9px #d9b45a;transition:translate .25s,rotate .25s}
+    .spine:hover,.spine:focus-visible{translate:0 -16px;rotate:-3deg}
+    .books-grid.as-shelf{display:block}
+
+    /* رسالة */
+    .pigeon-box{margin-top:24px;border-top:1px dashed var(--gold);padding-top:20px}
+    .msg-box{width:100%;min-height:96px;resize:vertical;margin:8px 0 10px}
+
+    /* لوحة التحكم */
+    .dock{position:fixed;right:14px;bottom:14px;z-index:120;display:flex;gap:6px;padding:7px;border-radius:99px;background:var(--glass);backdrop-filter:blur(12px);border:1.5px solid var(--gold);box-shadow:var(--shadow-rich)}
+    .dock button{width:40px;height:40px;border-radius:50%;border:0;background:transparent;cursor:pointer;font-size:1.2rem;color:var(--heading)}
+    .dock button:hover{background:var(--paper-tint)}
+    .dock button.on{background:var(--gold)}
+    .ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);pointer-events:none;animation:rip .6s ease-out forwards}
+    @keyframes rip{to{scale:14;opacity:0}}
+    .btn,.cat-btn,.book-btn{position:relative;overflow:hidden}
+    .toast{position:fixed;bottom:78px;left:50%;translate:-50% 0;z-index:200;background:#141b33;color:#f6dc98;border:1px solid var(--gold);padding:10px 20px;border-radius:99px;max-width:92vw;text-align:center;animation:rise .4s}
+    footer.site-footer{padding-bottom:90px}
+    body.still *,body.still *::before,body.still *::after{animation-play-state:paused!important}
+    body.still .reveal{opacity:1;translate:0 0}
+    :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+    @media(max-width:880px){
+      .container{width:min(1200px,calc(100% - 32px))}
+      .topbar-inner{flex-wrap:wrap}.topbar-left-group{gap:14px}nav.nav-links{gap:16px}
+      .side-elevator{display:none}
+      .hero{padding-bottom:210px}#landscape{height:220px}
+      .halo{inset:-20px}
+      .dock{right:8px;bottom:8px;gap:2px;padding:4px}.dock button{width:34px;height:34px;font-size:1rem}
+      .topbar-inner{padding:8px 0;gap:6px}
+    }
+    @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}.ticker div{animation:none}.boat{animation:none;transform:translateX(300px)}}
+    body[data-sky="night"] .books-counter{background:var(--paper-tint)}
+    body[data-sky="night"] #modalTopLabel{color:#e3c987!important}
+
+    /* ═════════ الإصدار الثالث ═════════ */
+    .nav-clock{font:700 .88rem "Tajawal",sans-serif;color:var(--heading);border:1px solid var(--gold);border-radius:99px;padding:1px 10px;margin-inline-start:-14px;direction:ltr;white-space:nowrap;font-variant-numeric:tabular-nums}
+    .about-grid{display:grid;grid-template-columns:1fr 310px;gap:24px;align-items:stretch}
+    .clock-card{background:linear-gradient(160deg,#241a45,#4a1830);border:2px solid var(--gold);border-radius:150px 150px 20px 20px;padding:22px 18px;text-align:center;color:#fbe9bd;box-shadow:var(--shadow-rich)}
+    .clock-card svg{width:100%;max-width:240px;display:block;margin:0 auto 10px}
+    .clock-digital{font:700 2rem "Tajawal",sans-serif;direction:ltr;font-variant-numeric:tabular-nums;line-height:1.3}
+    .clock-card small{display:block;opacity:.85;line-height:1.7}
+    .clock-card button{margin-top:10px;background:none;border:1px solid #e8c67599;color:#fbe9bd;border-radius:99px;padding:4px 14px;font:700 .8rem "Tajawal",sans-serif;cursor:pointer}
+    body[data-sky="night"] #landscape{filter:brightness(.62) saturate(.8)}
+    body[data-sky="dusk"] #landscape,body[data-sky="dawn"] #landscape{filter:brightness(.9) sepia(.18)}
+
+    .side-elevator{left:auto;right:5px;gap:7px;padding:5px;opacity:0;visibility:hidden;transform:translate(70px,-50%);transition:opacity .35s,transform .35s,visibility .35s}
+    .side-elevator.show,.side-elevator:focus-within{opacity:1;visibility:visible;transform:translate(0,-50%)}
+    .elevator-btn{width:36px;height:36px}
+    .dock{right:auto;left:14px}
+
+    .orbit{width:min(500px,100%);touch-action:pan-y;cursor:grab;user-select:none}
+    .orbit svg{overflow:visible}
+    .orbit .ring{transform-origin:50px 50px;animation:spinSlow 40s linear infinite}
+    .orbit .ring.rev{animation-direction:reverse;animation-duration:26s}
+    .orbit .core{width:108px;height:108px;z-index:1;animation:coreGlow 2.6s ease-in-out infinite}
+    @keyframes coreGlow{0%,100%{box-shadow:0 0 0 0 rgba(232,198,117,.65),0 0 24px rgba(232,198,117,.4)}60%{box-shadow:0 0 0 22px rgba(232,198,117,0),0 0 46px rgba(232,198,117,.85)}}
+    .orbit .node{width:84px;height:84px;z-index:2;align-content:center;line-height:1.35;background:radial-gradient(circle at 35% 30%,var(--paper-card),var(--paper-tint))}
+    .orbit .node em{display:block;font-style:normal;font-size:1.5rem}
+
+    .msg-form{margin-top:22px;border-top:1px dashed var(--gold);padding-top:20px}
+    .msg-form .msg-box{width:100%;margin:0;min-height:0}
+    .msg-form textarea.msg-box{min-height:130px;resize:vertical}
+    .msg-form .field-group{margin-bottom:12px}
+    .msg-form .admin-form-grid{margin-bottom:0}
+    .msg-form .hp{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+    .sent{text-align:center;padding:24px 10px;color:var(--heading);animation:rise .5s}
+    .sent .env{font-size:3.4rem;display:inline-block;animation:flyOff 2.4s ease-in-out infinite}
+    @keyframes flyOff{0%{translate:40px 10px;rotate:8deg;opacity:0}25%{opacity:1}75%{opacity:1}100%{translate:-60px -26px;rotate:-14deg;opacity:0}}
+    .social-grid{justify-content:center;gap:16px}
+    .soc{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:1.55rem;color:#f6dc98;background:linear-gradient(145deg,#141b33,#253561);border:2px solid var(--gold);text-decoration:none;box-shadow:var(--shadow-soft);transition:translate .25s,rotate .25s}
+    .soc:hover{translate:0 -6px;rotate:-8deg}
+
+    #intro.play .in-photo{animation:inPop 1s cubic-bezier(.2,1.4,.4,1) forwards}
+    #intro.play .in-ring{animation-delay:1.24s}
+    #intro.play .in-ring+.in-ring{animation-delay:2.39s}
+    @media(max-width:880px){
+      .about-grid{grid-template-columns:1fr}
+      .side-elevator{display:flex;left:auto;right:3px}
+      .elevator-btn{width:32px;height:32px}
+      .dock{right:auto;left:8px}
+      .clock-card{max-width:340px;width:100%;margin:0 auto}
+    }
+
+    /* ═════════ الإصدار السادس: الهاتف والشاشة الأولى ═════════ */
+    .scene{position:absolute;bottom:0;left:0;width:100%;z-index:1;direction:ltr}
+    .scene #landscape{position:static;width:100%}
+    .bottom-nav{display:none}
+    /* الحاسوب المحمول: المشهد ظاهر من أول لحظة */
+    @media(min-width:881px) and (max-height:880px){
+      .hero{padding:18px 0 196px}
+      .scene #landscape{height:190px}
+      .classic-portrait-wrap{max-width:225px}
+      .portrait-plate{font-size:.98rem;padding:3px 6px;white-space:nowrap}
+      .hero h1{font-size:2.7rem;margin-bottom:4px}
+      .hero-badge{margin-bottom:6px}
+      .roles{min-height:1.9em;font-size:1.25rem}
+      .hero-lead{margin-bottom:12px;font-size:1.02rem}
+      .hero-quote-strip{padding:8px 16px;margin-bottom:14px;font-size:1.05rem}
+    }
+    @media(max-width:880px){
+      body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+      .container{width:calc(100% - 24px)}
+      /* شريط علوي بسطر واحد */
+      .topbar-inner{flex-wrap:nowrap;padding:6px 0;gap:6px}
+      .brand-mark{gap:7px;min-width:0}
+      .brand-seal{width:34px;height:34px;font-size:1.1rem;border-radius:9px;flex:none}
+      .brand-name{font-size:.98rem;white-space:nowrap;line-height:1.5}
+      .brand-sub{display:none}
+      .brand-title-wrap .nav-clock{align-self:flex-start;margin:0;border:0;padding:0;font-size:.7rem;color:var(--gold-dark);line-height:1.1}
+      .topbar-left-group{gap:4px;flex:none}
+      nav.nav-links{display:none}
+      .gear-btn{width:32px;height:32px}
+      .dock{position:static;background:none;border:0;box-shadow:none;padding:0;gap:0;backdrop-filter:none}
+      .dock button{width:30px;height:32px;font-size:.95rem}
+      /* شريط تنقل سفلي */
+      .bottom-nav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;left:0;right:0;z-index:120;background:var(--paper-card);border-top:1.5px solid var(--gold);padding:5px 0 calc(5px + env(safe-area-inset-bottom));box-shadow:0 -6px 18px rgba(50,30,20,.14)}
+      .bottom-nav a{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--ink-muted);font-weight:700;font-size:.72rem;line-height:1.5}
+      .bottom-nav a i{font-style:normal;font-size:1.15rem}
+      .bottom-nav a.on{color:var(--accent)}
+      .side-elevator{right:2px;gap:5px;padding:3px}
+      .side-elevator.show{opacity:.88}
+      .elevator-btn{width:28px;height:28px;font-size:.7rem}
+      .toast{bottom:76px}
+      footer.site-footer{padding:20px 0}
+      /* الواجهة الأولى */
+      .hero{padding:10px 0 142px}
+      .hero-grid{gap:8px}
+      .hero-grid>.classic-portrait-wrap{order:-1;max-width:138px;width:138px}
+      .classic-frame{padding:7px;border-radius:16px}
+      .portrait-crop{aspect-ratio:1}
+      .portrait-plate,.corner-ornament{display:none}
+      .halo{inset:-14px}
+      .hero-badge{display:none}
+      .hero h1{font-size:1.9rem;margin:0}
+      .roles{font-size:1.05rem;min-height:1.8em}
+      .hero-lead{font-size:.9rem;line-height:1.7;margin-bottom:8px}
+      .hero-quote-strip{display:none}
+      .hero-actions{flex-wrap:nowrap;gap:8px}
+      .hero-actions .btn{padding:9px 12px;font-size:.84rem;flex:1}
+      /* المشهد يُسحب أفقياً ليظهر كاملاً */
+      .scene{overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+      .scene::-webkit-scrollbar{display:none}
+      .scene #landscape{width:692px;height:150px;max-width:none}
+      .hint{display:none}
+      .ticker{padding:5px 0;font-size:.95rem}
+      /* الأقسام */
+      section.block{padding:30px 0}
+      .section-head{margin-bottom:18px}
+      .section-head h2{font-size:1.6rem}
+      .section-head p{font-size:.88rem;margin-bottom:6px}
+      .about-card,.contact-card{padding:16px}
+      .about-text{font-size:.95rem;margin-bottom:14px}
+      .highlights-grid{gap:8px;grid-template-columns:1fr}
+      .highlight-box{padding:10px 14px}
+      .highlight-box span{font-size:.86rem}
+      .clock-card{max-width:260px;padding:16px 12px}
+      .clock-card svg{max-width:160px}
+      .clock-digital{font-size:1.5rem}
+      .stats{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+      .stat{padding:16px 4px 10px;font-size:.74rem;line-height:1.5}
+      .stat b{font-size:1.6rem}
+      .orbit{width:min(290px,100%);margin-top:20px}
+      .orbit .node{width:60px;height:60px;font-size:.72rem}
+      .orbit .node em{font-size:1.05rem}
+      .orbit .core{width:76px;height:76px;font-size:1.1rem}
+      .wisdom .inner{padding:18px 14px}
+      /* المكتبة: كتابان في الصف */
+      .library-controls{padding:10px;gap:8px;margin-bottom:14px;border-radius:14px}
+      .controls-top{gap:6px}
+      .search-wrap{flex:1 1 100%}
+      .search-wrap input{padding:9px 12px;font-size:16px}
+      .books-counter{font-size:.76rem;padding:2px 12px}
+      .categories-bar,.tools{flex-wrap:nowrap;overflow-x:auto;gap:6px;scrollbar-width:none;padding-bottom:2px}
+      .categories-bar>*,.tools>*{flex:none}
+      .cat-btn,.sort-select,.tools .btn{padding:6px 11px;font-size:.78rem}
+      .books-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+      .books-grid.as-shelf{display:block}
+      .book-card{border-radius:12px;min-width:0}
+      .book-body{padding:8px;gap:4px}
+      .book-title{font-size:.98rem;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:3.1em}
+      .book-meta{font-size:.68rem;gap:4px;justify-content:space-between}
+      .book-meta span+span,.book-desc{display:none}
+      .book-actions{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:0}
+      .book-btn{padding:6px 2px;font-size:.74rem;border-radius:8px;min-width:0}
+      .book-btn-preview{grid-column:1/-1}
+      .book-actions .book-btn-details:only-child{grid-column:1/-1}
+      .book-cat-tag{top:6px;right:6px;font-size:.6rem;padding:1px 7px;max-width:calc(100% - 12px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .fav{width:30px;height:30px;font-size:1rem;bottom:6px;left:6px}
+      /* التواصل */
+      .social-grid{gap:10px}
+      .soc{width:42px;height:42px;font-size:1.1rem}
+      .msg-form{margin-top:14px;padding-top:12px}
+      .msg-form .field-group{margin-bottom:8px}
+      .msg-form .admin-form-grid{gap:0}
+      .msg-form .msg-box{padding:8px 10px;font-size:16px}
+      .msg-form textarea.msg-box{min-height:96px}
+      #sendBird{width:100%}
+      .modal-backdrop{padding:8px}
+      .modal-box{padding:14px}
+    }
+
+    /* ═════════ الإصدار السابع: رحلة العراق والفخامة ═════════ */
+    .scene-wrap{position:absolute;left:0;right:0;bottom:0;z-index:3}
+    .scene-wrap .scene{position:static;overflow-x:auto;scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain}
+    .scene-wrap .scene::-webkit-scrollbar{display:none}
+    .scene-wrap .scene #landscape{position:static;display:block;height:230px;width:3185px;max-width:none}
+    .stations{display:flex;justify-content:center;gap:6px;padding:0 8px 4px;direction:rtl}
+    .stations button{border:1px solid var(--gold);background:var(--glass);color:var(--heading);border-radius:99px;padding:2px 14px;font:700 .8rem "Tajawal",sans-serif;cursor:pointer;white-space:nowrap}
+    .stations button.on{background:var(--gold);color:#141b33}
+    .spot-card{position:absolute;left:50%;translate:-50% 0;bottom:62px;width:min(340px,92%);background:rgba(20,27,51,.94);color:#f7f1e3;border:1.5px solid var(--gold);border-radius:14px;padding:8px 14px;text-align:center;font-size:.86rem;line-height:1.7;z-index:4;animation:rise .35s}
+    .spot-card b{display:block;color:#e8c675;font-size:1rem}
+    .spot{cursor:pointer;outline:none}.spot:hover,.spot:focus-visible{filter:brightness(1.18) drop-shadow(0 0 5px #ffd56b)}
+    #landscape .lamp{opacity:0}
+    body[data-sky="night"] #landscape .lamp,body[data-sky="dusk"] #landscape .lamp{opacity:.95}
+    body[data-sky="night"] #landscape{filter:none}
+    body[data-sky="night"] #landscape path:not(.wave),body[data-sky="night"] #landscape rect:not(.lamp){filter:brightness(.7)}
+    body[data-sky="night"] #landscape .wave{filter:brightness(.55)}
+    .walk{animation:walk 9s linear infinite alternate}
+    @keyframes walk{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
+    .step{animation:step .55s ease-in-out infinite alternate}
+    @keyframes step{to{transform:translateY(-1.8px)}}
+    .voyage{animation:voyage linear infinite}.voyage.back{animation-name:voyageBack}
+    @keyframes voyage{from{transform:translateX(-200px)}to{transform:translateX(3800px)}}
+    @keyframes voyageBack{from{transform:translateX(3800px)}to{transform:translateX(-200px)}}
+    .oar{animation:row 1.8s ease-in-out infinite alternate}
+    @keyframes row{from{transform:rotate(-16deg)}to{transform:rotate(24deg)}}
+    .wake{animation:wakeFx 1.4s ease-in-out infinite alternate}
+    @keyframes wakeFx{to{opacity:.25;transform:translateX(-7px)}}
+    .spin{animation:rock 5s ease-in-out infinite alternate}
+    @keyframes rock{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+    .car{animation:drive 7s linear infinite}
+    @keyframes drive{from{transform:translateX(-34px)}to{transform:translateX(134px)}}
+    .net{transform-origin:6px -8px;animation:cast 4.5s ease-in-out infinite}
+    @keyframes cast{0%,100%{transform:scale(.2);opacity:0}35%,70%{transform:scale(1);opacity:1}}
+    .steam{animation:steam 2.4s ease-out infinite}
+    @keyframes steam{from{transform:translateY(3px);opacity:.9}to{transform:translateY(-9px);opacity:0}}
+    .scene-wrap.off *{animation-play-state:paused!important}
+    .hero{padding-bottom:275px}
+
+    /* هوية واحدة: كحلي وعاجي وذهبي، وخطان */
+    .floating-motifs,.ambient-orbs,.artistic-pattern{display:none}
+    .brand-seal,.brand-seal *,.hero h1,.in-name,.in-face span,.portrait-crop .mono,.gen-cover b,.orbit .core{font-family:"Amiri",serif}
+    .about-card,.contact-card,.library-controls{outline:1px solid rgba(198,146,44,.6);outline-offset:-8px;border-radius:20px}
+    .contact-card{border-right-width:1px}
+    .ornament-divider{font-size:0}
+    .ornament-divider::before,.ornament-divider::after{content:"";height:1px;width:120px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    .ornament-divider{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke='%23c6922c' stroke-width='1.6'%3E%3Crect x='10' y='10' width='20' height='20'/%3E%3Crect x='10' y='10' width='20' height='20' transform='rotate(45 20 20)'/%3E%3Ccircle cx='20' cy='20' r='4'/%3E%3C/svg%3E") center/28px no-repeat;height:30px;gap:40px}
+
+    .more-books{grid-column:1/-1;justify-self:center}
+    .about-tabs{display:none}
+    @media(min-width:1100px){
+      .books-grid:not(.as-shelf){grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+      .book-card .book-body{padding:12px}
+      .book-card .book-title{font-size:1.15rem}
+      .book-card .book-btn{font-size:.78rem;padding:7px 6px}
+    }
+    @media(min-width:881px) and (max-height:880px){
+      .hero{padding:14px 0 236px}
+      .scene-wrap .scene #landscape{height:200px;width:2769px}
+    }
+    @media(max-width:880px){
+      .hero{padding:8px 0 186px}
+      .scene-wrap .scene #landscape{height:158px;width:2188px}
+      .stations{gap:4px;padding:0 4px 3px}
+      .stations button{padding:1px 8px;font-size:.7rem}
+      .spot-card{bottom:30px;font-size:.8rem}
+      .about-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}
+      .about-tabs button{border:1px solid var(--gold);background:var(--paper-card);color:var(--heading);border-radius:10px;padding:7px;font:800 .84rem "Tajawal",sans-serif}
+      .about-tabs button[aria-selected="true"]{background:#253561;color:#fbeabf}
+      #about[data-tab="bio"] .clock-card,#about[data-tab="bio"] .orbit,#about[data-tab="bio"] .orbit+p{display:none}
+      #about[data-tab="clock"] .about-card,#about[data-tab="clock"] .orbit,#about[data-tab="clock"] .orbit+p{display:none}
+      #about[data-tab="wheel"] .about-grid,#about[data-tab="wheel"] .stats{display:none}
+      #about[data-tab="clock"] .stats{display:none}
+      .highlights-grid{display:flex;overflow-x:auto;gap:8px;scrollbar-width:none;scroll-snap-type:x mandatory}
+      .highlight-box{flex:0 0 78%;scroll-snap-align:start}
+      .modal-backdrop{align-items:flex-end;padding:0}
+      .modal-box,.modal-box.small-box{width:100%;max-height:88vh;border-radius:22px 22px 0 0;animation:sheet .3s ease-out}
+      .modal-box.reader-mode{height:94vh;max-height:94vh}
+      .modal-box::before{content:"";display:block;width:46px;height:5px;border-radius:9px;background:var(--gold);margin:-4px auto 8px;flex:none}
+      @keyframes sheet{from{transform:translateY(100%)}}
+    }
+    .book-card[hidden]{display:none!important}
+    body[data-sky="night"] #landscape text.name,body[data-sky="dusk"] #landscape text.name{fill:#fbe3a8}
+    @media(min-width:881px) and (max-height:700px){
+      .hero{padding:6px 0 204px}
+      .scene-wrap .scene #landscape{height:172px;width:2382px}
+    }
+
+    /* ═════════ الإصدار الثامن: الصورة والمشهد المنساب ═════════ */
+    .topbar .dock{position:static;background:none;border:0;box-shadow:none;padding:0;gap:2px;backdrop-filter:none}
+
+    /* الصورة: محراب مذهّب تتمركز خلفه الدائرة تماماً */
+    .hero{padding-top:40px}
+    .classic-portrait-wrap{position:relative;width:min(300px,100%);max-width:300px;margin:26px auto 30px;aspect-ratio:4/5}
+    .classic-portrait-wrap .halo{position:absolute;inset:auto;left:50%;top:50%;width:138%;height:auto;aspect-ratio:1;translate:-50% -50%;opacity:.6}
+    .orbit-ring{position:absolute;left:50%;top:50%;width:150%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:1px dashed rgba(198,146,44,.45);animation:spinSlow 90s linear infinite reverse;pointer-events:none}
+    .orbit-ring i{position:absolute;width:9px;height:9px;border-radius:50%;background:#e8c675;box-shadow:0 0 10px 3px rgba(232,198,117,.7)}
+    .orbit-ring i:nth-child(1){left:14%;top:14%}.orbit-ring i:nth-child(2){right:14%;bottom:14%}.orbit-ring i:nth-child(3){right:-4px;top:50%;width:6px;height:6px}
+    .classic-portrait-glow{inset:-8%;border-radius:50%}
+    .classic-frame{position:absolute;inset:0;z-index:1;padding:11px;border-radius:999px 999px 22px 22px;transform:none}
+    .classic-frame:hover{transform:none}
+    .classic-frame::before{content:"";position:absolute;inset:4px;border:1px solid var(--gold);border-radius:999px 999px 18px 18px;pointer-events:none;z-index:3}
+    .portrait-crop{width:100%;height:100%;aspect-ratio:auto;border-radius:999px 999px 14px 14px;background:#f1e2c0}
+    .portrait-crop img,.classic-frame:hover .portrait-crop img{object-position:50% 50%;transform:scale(1.2);transform-origin:50% 52%}
+    .portrait-crop::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.45) 50%,transparent 60%) no-repeat;background-size:260% 100%;animation:glint 7s ease-in-out infinite;pointer-events:none}
+    @keyframes glint{0%,60%{background-position:130% 0}100%{background-position:-60% 0}}
+    .crest{position:absolute;z-index:4;left:50%;top:-21px;translate:-50% 0;width:42px;height:42px;filter:drop-shadow(0 3px 5px rgba(0,0,0,.25))}
+    .portrait-plate{position:absolute;z-index:4;left:50%;bottom:-19px;translate:-50% 0;margin:0;white-space:nowrap;padding:3px 22px;border-radius:99px;border:1.5px solid var(--gold);font-size:1.12rem;box-shadow:0 8px 18px rgba(0,0,0,.28)}
+    .corner-ornament{display:none}
+    .lantern{position:absolute;z-index:2;top:30%;width:30px;transform-origin:50% 0;animation:swing 4.5s ease-in-out infinite alternate;pointer-events:none}
+    .lantern.a{left:-46px}.lantern.b{right:-46px;animation-delay:-2.2s}
+    @keyframes swing{from{rotate:-7deg}to{rotate:7deg}}
+    .twinkle{position:absolute;color:#d9a537;animation:twinkle 3s ease-in-out infinite;pointer-events:none;line-height:1}
+    @keyframes twinkle{0%,100%{opacity:.15;scale:.6}50%{opacity:1;scale:1.15}}
+
+    /* المشهد: ينساب متصلاً بلا نهاية */
+    .scene-wrap .scene{overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+    .scene-wrap .scene:active{cursor:grabbing}
+    .scene-track{display:flex;width:max-content;will-change:transform}
+    .scene-track>svg{flex:none;overflow:hidden}
+    .scene-wrap .scene .scene-track>svg{position:static;display:block;height:230px;width:3185px;max-width:none}
+    .oar{animation-duration:2.8s}.bob{animation-duration:3.4s}
+    .voyage{animation-name:voyage}.voyage.back{animation-name:voyageBack}
+    @keyframes voyage{from{transform:translateX(0)}to{transform:translateX(3600px)}}
+    @keyframes voyageBack{from{transform:translateX(3600px)}to{transform:translateX(0)}}
+    .glit{animation:twinkleW 3.2s ease-in-out infinite}
+    @keyframes twinkleW{0%,100%{opacity:0}50%{opacity:.85}}
+    .fish{opacity:0;animation:leap 11s linear infinite}
+    @keyframes leap{0%{transform:translate(0,12px) rotate(-50deg);opacity:0}2%{opacity:1}7%{transform:translate(18px,-22px) rotate(0)}12%{opacity:1;transform:translate(36px,12px) rotate(50deg)}13%,100%{opacity:0;transform:translate(36px,14px)}}
+    .candle{animation:drift 22s linear forwards}
+    @keyframes drift{0%{opacity:0;transform:translateX(0)}6%,80%{opacity:1}100%{opacity:0;transform:translateX(-120px)}}
+    .ripple{fill:none;stroke:#fff3d6;stroke-width:1.6;transform-box:fill-box;transform-origin:center;animation:ripple 1.8s ease-out forwards}
+    @keyframes ripple{from{transform:scale(.2);opacity:1}to{transform:scale(3.2);opacity:0}}
+    .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flick .5s ease-in-out infinite alternate}
+    @keyframes flick{to{transform:scale(.8,1.18)}}
+    body[data-sky="night"] #landscape .scene-glow,body[data-sky="night"] .scene-track path.flame{filter:none}
+
+    /* المكتبة: بطاقات تتفاعل مع المؤشر */
+    @media(hover:hover){
+      .books-grid:not(.as-shelf) .book-card{transform-style:preserve-3d;transition:transform .25s ease,box-shadow .25s}
+      .books-grid:not(.as-shelf) .book-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(240px at var(--mx,50%) var(--my,50%),rgba(255,220,130,.28),transparent 70%);transition:opacity .25s}
+      .books-grid:not(.as-shelf) .book-card:hover{box-shadow:0 22px 40px rgba(20,27,51,.3),0 0 0 1.5px var(--gold)}
+      .books-grid:not(.as-shelf) .book-card:hover::after{opacity:1}
+    }
+
+    @media(min-width:881px) and (max-height:880px){
+      .hero{padding:12px 0 232px}
+      .classic-portrait-wrap{width:244px;max-width:244px;margin:26px auto 20px}
+      .portrait-plate{font-size:.95rem;padding:2px 14px}
+      .scene-wrap .scene .scene-track>svg{height:200px;width:2769px}
+    }
+    @media(min-width:881px) and (max-height:700px){
+      .hero{padding:6px 0 180px}
+      .classic-portrait-wrap{width:212px;max-width:212px;margin:24px auto 18px}
+      .scene-wrap .scene .scene-track>svg{height:172px;width:2382px}
+    }
+    @media(max-width:880px){
+      .topbar .dock{gap:0}
+      .hero{padding:12px 0 172px}
+      .hero-grid>.classic-portrait-wrap{order:-1;width:140px;max-width:140px;margin:18px auto 8px}
+      .classic-frame{padding:6px}.classic-frame::before{inset:2px}
+      .crest{width:28px;height:28px;top:-14px}
+      .lantern{width:18px}.lantern.a{left:-44px}.lantern.b{right:-44px}
+      .orbit-ring{width:146%}
+      .classic-portrait-wrap .halo{width:136%}
+      .scene-wrap .scene .scene-track>svg{height:166px;width:2298px}
+    }
+    @media(max-width:370px){
+      .topbar .brand-name{font-size:.86rem}
+    }
+    @media(max-width:340px){
+      .hero-grid>.classic-portrait-wrap{width:122px;max-width:122px}
+      .topbar .dock #skyBtn{display:none}
+      .topbar .brand-name{font-size:.86rem}
+    }
+    @media(max-width:880px){.hero-lead{margin-inline:auto}.hero-actions{max-width:460px;margin-inline:auto}}
+  </style>
+</head>
+<body data-sky="night">
+  <div id="intro">
+    <div class="in-bg"></div><div class="in-rays"></div>
+    <div class="in-center">
+      <div class="in-photo">
+        <i class="in-ring"></i><i class="in-ring"></i>
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="r1" cx="50" cy="50" r="43"/><circle class="r2" cx="50" cy="50" r="48"/></svg>
+        <div class="in-face"><span aria-hidden="true">س</span><img src="avatar.jpg" alt="" onerror="this.style.display='none'" /></div>
+      </div>
+      <div class="in-name">أحمد محيميد السابري</div>
+      <div class="in-sub">الخزانة الفكرية والمؤلفات</div>
+    </div>
+    <button type="button" class="in-skip">تخطّي</button>
+  </div>
+  <canvas id="skyBack" aria-hidden="true"></canvas>
+  <canvas id="skyFront" aria-hidden="true"></canvas>
+  <div class="dock" role="toolbar" aria-label="أدوات المشهد">
+    <button type="button" id="skyBtn" title="تغيير وقت السماء" aria-label="تغيير وقت السماء">🕰️</button>
+    <button type="button" id="soundBtn" title="صوت التغريد" aria-label="صوت التغريد">🔇</button>
+    <button type="button" id="motionBtn" title="إيقاف أو تشغيل الحركة" aria-label="إيقاف أو تشغيل الحركة">⏸️</button>
+  </div>
+
+  <div class="artistic-bg"></div>
+  <div class="artistic-pattern"></div>
+  <div class="ambient-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+  <div class="floating-motifs" id="floatingMotifs"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- أزرار الصعود والنزول في جانب الموقع -->
+  <div class="side-elevator" aria-label="التنقل السريع صعوداً ونزولاً">
+    <button type="button" class="elevator-btn" id="scrollTopBtn" title="الصعود إلى الأعلى">▲</button>
+    <button type="button" class="elevator-btn" id="scrollLibraryBtn" title="الانتقال إلى المكتبة">❖</button>
+    <button type="button" class="elevator-btn" id="scrollBottomBtn" title="النزول إلى الأسفل">▼</button>
+  </div>
+
+  <!-- شريط التحكم يظهر فقط بعد إدخال كلمة المرور عبر الترس -->
+  <div class="edit-mode-bar" id="editModeBar">
+    <div class="container edit-bar-inner">
+      <span style="font-weight: 700; font-size: 0.92rem;">وضع التحرير مفعّل — استخراج تلقائي للتصنيف والتاريخ من الرابط والصورة</span>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+        <button type="button" class="btn btn-gold btn-sm" id="addBookBarBtn">+ إضافة كتاب جديد</button>
+        <button type="button" class="btn btn-outline btn-sm" id="manageSocialBarBtn">إدارة التواصل</button>
+        <button type="button" class="btn btn-outline btn-sm" id="changePassBarBtn">تغيير كلمة المرور</button>
+        <button type="button" class="btn btn-primary btn-sm" id="downloadJsonBarBtn">حفظ وتنزيل books.json</button>
+        <button type="button" class="btn btn-outline btn-sm" id="downloadSocialBtn">تنزيل social.json</button>
+        <button type="button" class="btn btn-outline btn-sm" id="lockEditBarBtn">قفل التحرير</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand-mark">
+        <div class="brand-seal">س</div>
+        <div class="brand-title-wrap">
+          <span class="brand-name">أحمد محيميد السابري</span>
+          <span class="brand-sub">الخزانة الفكرية والمؤلفات</span>
+        </div>
+      </a>
+
+      <div class="topbar-left-group">
+        <nav class="nav-links">
+          <a href="#about">عني</a>
+          <span class="nav-clock" id="navClock" aria-label="الوقت الآن"></span>
+          <a href="#library">المكتبة</a>
+          <a href="#contact">التواصل</a>
+        </nav>
+
+        <button type="button" class="gear-btn" id="gearSettingsBtn" title="إعدادات وتعديل الموقع" aria-label="إعدادات وتعديل الموقع">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l-.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">مؤلفات وأبحاث ودراسات</span>
+        <h1>أحمد محيميد السابري</h1>
+        <div class="roles" aria-hidden="true"><span id="roleText"></span><i></i></div>
+        <p class="hero-lead">
+          محامٍ وصحفي وكاتب وباحث في القانون والتراث العربي، أجمع بين دقة البحث القانوني ورحابة الفلسفة والأدب والتاريخ.
+        </p>
+        <div class="hero-quote-strip">
+          «أؤمن بأن المعرفة رحلة لا تنتهي، وأن للكلمة والفكرة أثراً يتجاوز حدود الزمان والمكان.»
+        </div>
+        <div class="hero-actions">
+          <a href="#library" class="btn btn-primary">تصفح المكتبة والكتب</a>
+          <a href="#about" class="btn btn-outline">السيرة والنبذة التعريفية</a>
+        </div>
+      </div>
+
+      <div class="classic-portrait-wrap">
+        <div class="classic-portrait-glow"></div>
+        <div class="orbit-ring" aria-hidden="true"><i></i><i></i><i></i></div>
+        <svg class="halo" viewBox="0 0 100 100" aria-hidden="true"><rect x="20" y="20" width="60" height="60" transform="rotate(0 50 50)"/><rect x="20" y="20" width="60" height="60" transform="rotate(22.5 50 50)"/><rect x="20" y="20" width="60" height="60" transform="rotate(45 50 50)"/><rect x="20" y="20" width="60" height="60" transform="rotate(67.5 50 50)"/><circle cx="50" cy="50" r="48"/></svg>
+        <svg class="lantern a" viewBox="0 0 30 70" aria-hidden="true"><path d="M15 0V16" stroke="#c6922c" stroke-width="1.4"/><path d="M9 16h12l3 7H6z" fill="#c6922c"/><path d="M6 23h18l3 14-6 17H9L3 37z" fill="#ffcf6a" stroke="#8c6216" stroke-width="2"/><path d="M15 23v31M3 37h24" stroke="#8c6216" stroke-width="1.2"/><ellipse cx="15" cy="39" rx="4" ry="7" fill="#fff6d0"/><path d="M10 54h10l-5 10z" fill="#c6922c"/></svg><svg class="lantern b" viewBox="0 0 30 70" aria-hidden="true"><path d="M15 0V16" stroke="#c6922c" stroke-width="1.4"/><path d="M9 16h12l3 7H6z" fill="#c6922c"/><path d="M6 23h18l3 14-6 17H9L3 37z" fill="#ffcf6a" stroke="#8c6216" stroke-width="2"/><path d="M15 23v31M3 37h24" stroke="#8c6216" stroke-width="1.2"/><ellipse cx="15" cy="39" rx="4" ry="7" fill="#fff6d0"/><path d="M10 54h10l-5 10z" fill="#c6922c"/></svg><span class="twinkle" style="left:-14%;top:4%;animation-delay:-0s;font-size:17px">✦</span><span class="twinkle" style="right:-12%;top:12%;animation-delay:-1.1s;font-size:12px">✦</span><span class="twinkle" style="left:-20%;bottom:16%;animation-delay:-1.9s;font-size:11px">✦</span><span class="twinkle" style="right:-18%;bottom:8%;animation-delay:-0.6s;font-size:18px">✦</span>
+        <div class="classic-frame">
+          <svg class="crest" viewBox="0 0 40 40" aria-hidden="true"><g fill="#253561" stroke="#e8c675" stroke-width="1.8"><rect x="9" y="9" width="22" height="22"/><rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)"/></g><circle cx="20" cy="20" r="6" fill="#e8c675"/></svg>
+          <span class="corner-ornament corner-tr"></span>
+          <span class="corner-ornament corner-tl"></span>
+          <span class="corner-ornament corner-br"></span>
+          <span class="corner-ornament corner-bl"></span>
+          <div class="portrait-crop">
+            <span class="mono" aria-hidden="true">س</span>
+            <img src="avatar.jpg" alt="أحمد محيميد السابري" onerror="this.style.display='none'" />
+          </div>
+          <div class="portrait-plate">أحمد محيميد السابري</div>
+        </div>
+      </div>
+    </div>
+    <div class="scene-wrap">
+      <div class="spot-card" id="spotCard" role="status" hidden></div>
+      <div class="scene"><svg id="landscape" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg></div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div><span>✦ وَخَيرُ جَليسٍ في الزَمانِ كِتابُ</span><span>✦ المعرفة رحلة لا تنتهي</span><span>✦ القانون • التراث • الأدب • الفلسفة • التاريخ</span><span>✦ للكلمة أثرٌ يتجاوز حدود الزمان والمكان</span><span>✦ وَخَيرُ جَليسٍ في الزَمانِ كِتابُ</span><span>✦ المعرفة رحلة لا تنتهي</span><span>✦ القانون • التراث • الأدب • الفلسفة • التاريخ</span><span>✦ للكلمة أثرٌ يتجاوز حدود الزمان والمكان</span><span>✦ وَخَيرُ جَليسٍ في الزَمانِ كِتابُ</span><span>✦ المعرفة رحلة لا تنتهي</span><span>✦ القانون • التراث • الأدب • الفلسفة • التاريخ</span><span>✦ للكلمة أثرٌ يتجاوز حدود الزمان والمكان</span><span>✦ وَخَيرُ جَليسٍ في الزَمانِ كِتابُ</span><span>✦ المعرفة رحلة لا تنتهي</span><span>✦ القانون • التراث • الأدب • الفلسفة • التاريخ</span><span>✦ للكلمة أثرٌ يتجاوز حدود الزمان والمكان</span></div></div>
+
+  <section id="about" class="block" data-tab="bio">
+    <div class="container">
+      <div class="section-head">
+        <h2>عني</h2>
+        <p>مسيرة علمية وفكرية تجمع بين القانون والإعلام والأدب والفنون الرقمية.</p>
+        <div class="ornament-divider">❖</div>
+      </div>
+
+      <div class="about-tabs" role="tablist">
+        <button type="button" role="tab" data-t="bio" aria-selected="true">نبذة</button>
+        <button type="button" role="tab" data-t="clock" aria-selected="false">الساعة</button>
+        <button type="button" role="tab" data-t="wheel" aria-selected="false">المعرفة</button>
+      </div>
+      <div class="about-grid">
+      <div class="about-card">
+        <div class="about-text">
+          <p>
+            أحمد محيميد، محامٍ وصحفي وكاتب وباحث في القانون والتراث العربي. حاصل على بكالوريوس الإعلام والقانون، وماجستير في القانون، وطالب دكتوراه في القانون بجامعة المنصورة.
+          </p>
+          <p>
+            أهتم بالأدب والفلسفة والتاريخ والبحث العلمي، وأجمع بين الكتابة والتصميم والتصوير والبرمجة. أؤمن بأن المعرفة رحلة لا تنتهي، وأن للكلمة والفكرة أثراً يتجاوز حدود الزمان والمكان.
+          </p>
+        </div>
+
+        <div class="highlights-grid">
+          <div class="highlight-box">
+            <strong>التكوين الأكاديمي</strong>
+            <span>بكالوريوس الإعلام والقانون، ماجستير في القانون، ودكتوراه في القانون بجامعة المنصورة.</span>
+          </div>
+          <div class="highlight-box">
+            <strong>المجالات المعرفية</strong>
+            <span>القانون، التراث العربي، الأدب، الفلسفة، والتاريخ.</span>
+          </div>
+          <div class="highlight-box">
+            <strong>المهارات الإبداعية</strong>
+            <span>الكتابة والتأليف، التصميم، التصوير، والبرمجة.</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="clock-card" aria-label="الساعة">
+        <svg id="clockSvg" viewBox="0 0 200 200" aria-hidden="true"></svg>
+        <div class="clock-digital" id="clockDigital"></div>
+        <small id="clockDate"></small><small id="clockHijri"></small><small id="clockZone" dir="ltr"></small>
+        <small id="sunTimes"></small>
+        <button type="button" id="geoBtn">📍 ضبط أدق حسب موقعي</button>
+      </aside>
+      </div>
+
+      <div class="stats" id="stats">
+        <div class="stat"><b data-count="0">0</b>مؤلَّف في الخزانة</div>
+        <div class="stat"><b data-count="0">0</b>تصنيف معرفي</div>
+        <div class="stat"><b data-count="0">0</b>صفحة مدوّنة</div>
+      </div>
+
+      <div class="orbit" id="orbit"><div class="core">المعرفة</div></div>
+      <p style="text-align:center;color:var(--ink-muted)">المس أي مجال لتبحث عنه في المكتبة، أو اسحب العجلة لتدويرها</p>
+
+      <button type="button" class="wisdom" id="wisdom">
+        <span class="inner" style="display:block"><q id="wisdomText">وَخَيرُ جَليسٍ في الزَمانِ كِتابُ</q><small id="wisdomBy">المتنبي — المس البطاقة لحكمة أخرى</small></span>
+      </button>
+    </div>
+  </section>
+
+  <section id="library" class="block">
+    <div class="container">
+      <div class="section-head">
+        <h2>خزانة الكتب والمؤلفات</h2>
+        <p>استعرض المؤلفات واقرأها مباشرة أو حمّل نسخها الرقمية بحسب التصنيف أو البحث الفوري.</p>
+        <div class="ornament-divider">❖</div>
+      </div>
+
+      <div class="library-controls">
+        <div class="controls-top">
+          <div class="search-wrap">
+            <input type="search" id="searchInput" placeholder="ابحث بعنوان الكتاب أو موضوعه أو تصنيفه..." />
+          </div>
+          <div class="books-counter" id="booksCounter">جاري تهيئة الخزانة...</div>
+        </div>
+        <div class="categories-bar" id="categoriesBar"></div>
+        <div class="tools">
+          <select id="sortSelect" class="sort-select" aria-label="ترتيب الكتب">
+            <option value="default">الترتيب الأصلي</option>
+            <option value="new">الأحدث إضافة</option>
+            <option value="title">حسب العنوان</option>
+          </select>
+          <button type="button" class="cat-btn" id="favBtn" aria-pressed="false">♥ المفضلة</button>
+          <button type="button" class="cat-btn" id="viewBtn">📚 عرض الرفّ</button>
+          <button type="button" class="btn btn-gold btn-sm" id="luckyBtn">✨ اختر لي كتاباً</button>
+        </div>
+      </div>
+
+      <div class="books-grid" id="booksGrid"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="block">
+    <div class="container">
+      <div class="section-head">
+        <h2>تواصل معي</h2>
+        <p>يسعدني أن تصلني رسالتك.</p>
+        <div class="ornament-divider">❖</div>
+      </div>
+      <div class="contact-card">
+        <div style="text-align:center"><button type="button" class="btn btn-gold btn-sm admin-only" id="contactManageBtn">+ إضافة / إدارة الروابط</button></div>
+        <div class="social-grid" id="socialLinksDisplay"></div>
+        <form class="msg-form" id="msgForm">
+          <h3 class="serif" style="color:var(--heading);font-size:1.5rem;margin-bottom:12px">✉️ أرسل لي رسالة</h3>
+          <div class="admin-form-grid">
+            <div class="field-group"><label for="fName">الاسم الكامل</label><input class="msg-box" id="fName" name="name" required autocomplete="name" /></div>
+            <div class="field-group"><label for="fMail">بريدك الإلكتروني</label><input class="msg-box" id="fMail" name="email" type="email" required autocomplete="email" dir="ltr" /></div>
+            <div class="field-group"><label for="fPhone">رقم الهاتف (اختياري)</label><input class="msg-box" id="fPhone" name="phone" type="tel" autocomplete="tel" dir="ltr" /></div>
+            <div class="field-group"><label for="fTopic">نوع الرسالة</label><select class="msg-box" id="fTopic" name="topic"><option>استشارة</option><option>استفسار عن كتاب</option><option>تعاون</option><option>دعوة</option><option>رأي أو ملاحظة</option><option>أخرى</option></select></div>
+          </div>
+          <div class="field-group"><label for="fSubject">عنوان الرسالة</label><input class="msg-box" id="fSubject" name="subject" required /></div>
+          <div class="field-group"><label for="birdMsg">التفاصيل</label><textarea class="msg-box" id="birdMsg" name="message" required></textarea></div>
+          <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button type="submit" class="btn btn-primary" id="sendBird">✉️ إرسال الرسالة</button>
+        </form>
+        <div class="sent" id="sentBox" role="status" hidden>
+          <span class="env">✉️</span>
+          <h3 class="serif" style="font-size:1.7rem">وصلت رسالتك، شكراً لك</h3>
+          <button type="button" class="btn btn-outline btn-sm" id="againBtn">رسالة جديدة</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="bottom-nav" aria-label="التنقل">
+    <a href="#" class="on"><i>🏠</i>الرئيسية</a>
+    <a href="#about" data-to="about"><i>👤</i>عني</a>
+    <a href="#library" data-to="library"><i>📚</i>المكتبة</a>
+    <a href="#contact" data-to="contact"><i>✉️</i>راسلني</a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container">
+      جميع الحقوق محفوظة &copy; <span>أحمد محيميد السابري</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="bookModal" aria-hidden="true">
+    <div class="modal-box" id="modalBox">
+      <div class="modal-top-bar">
+        <span id="modalTopLabel" style="font-weight: 700; color: var(--gold-dark); font-size: 0.92rem;"></span>
+        <button class="modal-close" id="closeModal" aria-label="إغلاق">&times;</button>
+      </div>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script>
+    let allBooks = [];
+    let activeCategory = "الكل";
+    let searchQuery = "";
+    let socialLinks = [];
+    let isEditUnlocked = false;
+
+    const tempCoverPreviews = new Map();
+    const PASS_STORAGE_KEY = "alsabri_admin_password_v1";
+    const SOCIAL_STORAGE_KEY = "alsabri_social_links_v1";
+    const DEFAULT_PASSWORD = "2026";
+
+    // حركة الإضاءة التفاعلية مع المؤشر
+    document.addEventListener("mousemove", (e) => {
+      const xPct = ((e.clientX / window.innerWidth) * 100).toFixed(1) + "%";
+      const yPct = ((e.clientY / window.innerHeight) * 100).toFixed(1) + "%";
+      document.documentElement.style.setProperty("--mouse-x", xPct);
+      document.documentElement.style.setProperty("--mouse-y", yPct);
+    });
+
+    // أزرار الصعود والنزول الجانبية
+    document.getElementById("scrollTopBtn").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    document.getElementById("scrollLibraryBtn").addEventListener("click", () => {
+      document.getElementById("library")?.scrollIntoView({ behavior: "smooth" });
+    });
+    document.getElementById("scrollBottomBtn").addEventListener("click", () => {
+      window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+    });
+
+    function getAdminPassword() {
+      return localStorage.getItem(PASS_STORAGE_KEY) || DEFAULT_PASSWORD;
+    }
+
+    function setEditMode(unlocked) {
+      isEditUnlocked = unlocked;
+      document.body.classList.toggle("edit-unlocked", unlocked);
+      document.getElementById("editModeBar").classList.toggle("active", unlocked);
+      document.getElementById("gearSettingsBtn").classList.toggle("unlocked", unlocked);
+      renderBooks();
+    }
+
+    (function initFloatingMotifs() {
+      const container = document.getElementById("floatingMotifs");
+      const glyphs = ["✦", "❖", "❋", "✧", "◈"];
+      for (let i = 0; i < 14; i++) {
+        const span = document.createElement("span");
+        span.className = "motif";
+        span.textContent = glyphs[i % glyphs.length];
+        span.style.left = `${(i * 7.2 + 2) % 96}%`;
+        span.style.animationDuration = `${20 + (i % 6) * 5}s`;
+        span.style.animationDelay = `${-(i * 3.1)}s`;
+        span.style.fontSize = `${1.05 + (i % 3) * 0.35}rem`;
+        container.appendChild(span);
+      }
+    })();
+
+    function cleanCategory(rawCat) {
+      if (!rawCat) return "عام";
+      return String(rawCat)
+        .replace(/^[:\s]+|\[تعديل\]/g, "")
+        .trim() || "عام";
+    }
+
+    // استنتاج التصنيف تلقائياً من العنوان والتفاصيل إذا كان التصنيف فارغاً أو عاماً
+    function autoInferCategory(title, desc, givenCategory) {
+      const cleaned = cleanCategory(givenCategory);
+      if (givenCategory && givenCategory.trim() && cleaned !== "عام") {
+        return cleaned;
+      }
+      const txt = `${title || ""} ${desc || ""}`;
+      if (/قصيدة|القصيد|ديوان|شعر|ممحاة|نافذة|مغانم|التيه/.test(txt)) return "الشعر والقصيدة";
+      if (/فلسفة|الوعي|المقامات|التخلي|الاحتمالات|اللب|المتاهة/.test(txt)) return "الفلسفة والوعي";
+      if (/الأعراف|الاجتماعية|العراقية|المجاملة|العزلة|التواصل|النظام/.test(txt)) return "الاجتماع والعلاقات";
+      if (/سكينة|الإنجاز|إدارة الداخل|النجاة|الغرق|العابرين|الشفاء/.test(txt)) return "التزكية وتطوير الذات";
+      if (/نهج البلاغة|الاستدراك|تراث|فقه/.test(txt)) return "التراث والبلاغة";
+      return "فكر وأدب";
+    }
+
+    // استنتاج تاريخ النشر تلقائياً إذا لم يُدخل يدوياً
+    function autoInferPublishDate(givenDate, desc) {
+      if (givenDate && givenDate.trim()) return givenDate.trim();
+      const yearMatch = String(desc || "").match(/\b(202[4-9]|203\d|199\d|20[0-1]\d)\b/);
+      if (yearMatch) return yearMatch[1];
+      const now = new Date();
+      return now.toLocaleDateString("ar-IQ", { year: "numeric", month: "long", day: "numeric" });
+    }
+
+    // استخراج عدد الصفحات تلقائياً من الوصف إذا لم يُدخل يدوياً
+    function autoInferPages(givenPages, desc) {
+      if (givenPages && String(givenPages).trim()) return String(givenPages).trim();
+      const m = String(desc || "").match(/(\d{2,4})\s*صفح/);
+      return m ? m[1] : "";
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function getBookDisplayCover(book) {
+      if (tempCoverPreviews.has(String(book.id))) {
+        return tempCoverPreviews.get(String(book.id));
+      }
+      return book.cover_image || "";
+    }
+
+    function parseDriveLinks(rawUrl) {
+      if (!rawUrl || !rawUrl.trim()) return null;
+      const url = rawUrl.trim();
+      const idMatch = url.match(/\/d\/([a-zA-Z0-9_-]+)/) || url.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+      if (idMatch && idMatch[1]) {
+        const fileId = idMatch[1];
+        return {
+          fileId,
+          viewUrl: `https://drive.google.com/file/d/${fileId}/view?usp=sharing`,
+          previewUrl: `https://drive.google.com/file/d/${fileId}/preview`,
+          downloadUrl: `https://drive.google.com/uc?export=download&id=${fileId}`
+        };
+      }
+      return {
+        fileId: "",
+        viewUrl: url,
+        previewUrl: url,
+        downloadUrl: url
+      };
+    }
+
+    function detectPlatformIcon(labelOrValue) {
+      const s = String(labelOrValue || "").toLowerCase();
+      if (s.includes("يوتيوب") || s.includes("youtube")) return "▶";
+      if (s.includes("تيليغرام") || s.includes("تليجرام") || s.includes("telegram") || s.includes("t.me")) return "✈";
+      if (s.includes("واتساب") || s.includes("whatsapp") || s.includes("wa.me")) return "💬";
+      if (s.includes("انستغرام") || s.includes("إنستغرام") || s.includes("instagram")) return "◎";
+      if (s.includes("فيسبوك") || s.includes("facebook")) return "f";
+      if (s.includes("تويتر") || s.includes("إكس") || s.includes("twitter") || s.includes("x.com")) return "𝕏";
+      if (s.includes("تيك توك") || s.includes("tiktok")) return "♪";
+      if (s.includes("لينكد") || s.includes("linkedin")) return "in";
+      if (s.includes("إيميل") || s.includes("بريد") || s.includes("email") || s.includes("mailto:") || s.includes("@")) return "✉";
+      if (s.includes("هاتف") || s.includes("تلفون") || s.includes("جوال") || s.includes("tel:") || /^\+?\d[\d\s-]{6,}$/.test(s.trim())) return "☎";
+      return "🌐";
+    }
+
+    function normalizeContactHref(value) {
+      const v = String(value || "").trim();
+      if (!v) return "#";
+      if (v.startsWith("http://") || v.startsWith("https://") || v.startsWith("mailto:") || v.startsWith("tel:")) {
+        return v;
+      }
+      if (v.includes("@") && !v.includes(" ")) {
+        return `mailto:${v}`;
+      }
+      if (/^\+?\d[\d\s-]{5,}$/.test(v)) {
+        return `tel:${v.replace(/\s+/g, "")}`;
+      }
+      return `https://${v}`;
+    }
+
+    function loadSocialLinks() {
+      try {
+        const saved = localStorage.getItem(SOCIAL_STORAGE_KEY);
+        socialLinks = saved ? JSON.parse(saved) : [];
+      } catch {
+        socialLinks = [];
+      }
+      renderSocialLinks();
+    }
+
+    function saveSocialLinks() {
+      localStorage.setItem(SOCIAL_STORAGE_KEY, JSON.stringify(socialLinks));
+      renderSocialLinks();
+    }
+
+    function renderSocialLinks() {
+      const PLATFORMS = [
+        ["فيسبوك", "fa-brands fa-facebook-f", /فيسبوك|facebook|fb\.com/],
+        ["إنستغرام", "fa-brands fa-instagram", /[إا]نستغرام|instagram/],
+        ["إكس", "fa-brands fa-x-twitter", /تويتر|إكس|twitter|\/\/(www\.)?x\.com/],
+        ["يوتيوب", "fa-brands fa-youtube", /يوتيوب|youtu/],
+        ["تيليغرام", "fa-brands fa-telegram", /تيليغرام|تليجرام|telegram|t\.me/],
+        ["واتساب", "fa-brands fa-whatsapp", /واتساب|whatsapp|wa\.me/],
+        ["تيك توك", "fa-brands fa-tiktok", /تيك توك|tiktok/],
+        ["لينكدإن", "fa-brands fa-linkedin-in", /لينكد|linkedin/]
+      ];
+      const link = (item, icon) => {
+        const href = normalizeContactHref(item.value);
+        const ext = href.startsWith("http") ? 'target="_blank" rel="noopener noreferrer"' : "";
+        const name = escapeHtml(item.label || item.value);
+        return `<a class="soc" href="${escapeHtml(href)}" ${ext} title="${name}" aria-label="${name}"><i class="${icon}"></i></a>`;
+      };
+      const used = new Set();
+      let html = PLATFORMS.map(([name, icon, re]) => {
+        const item = socialLinks.find((s) => !used.has(s) && re.test(`${s.label} ${s.value}`.toLowerCase()));
+        if (item) { used.add(item); return link(item, icon); }
+        return `<span class="soc" title="${name}" role="img" aria-label="${name}"><i class="${icon}"></i></span>`;
+      }).join("");
+      html += socialLinks.filter((s) => !used.has(s)).map((s) => {
+        const href = normalizeContactHref(s.value);
+        return link(s, href.startsWith("mailto:") ? "fa-solid fa-envelope" : href.startsWith("tel:") ? "fa-solid fa-phone" : "fa-solid fa-globe");
+      }).join("");
+      document.getElementById("socialLinksDisplay").innerHTML = html;
+    }
+
+    function renderCategories(books) {
+      const bar = document.getElementById("categoriesBar");
+      const counts = new Map();
+
+      books.forEach((b) => {
+        const cat = cleanCategory(b.category);
+        counts.set(cat, (counts.get(cat) || 0) + 1);
+      });
+
+      const populatedCats = Array.from(counts.entries())
+        .filter(([, count]) => count > 0)
+        .map(([cat]) => cat);
+
+      const categories = ["الكل", ...populatedCats];
+      bar.innerHTML = "";
+
+      categories.forEach((cat) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "cat-btn" + (activeCategory === cat ? " active" : "");
+        btn.textContent = cat === "الكل" ? `الكل (${books.length})` : `${cat} (${counts.get(cat)})`;
+        btn.addEventListener("click", () => {
+          activeCategory = cat;
+          renderCategories(allBooks);
+          renderBooks();
+        });
+        bar.appendChild(btn);
+      });
+    }
+
+    function getFilteredBooks() {
+      const q = searchQuery.trim().toLowerCase();
+      return allBooks.filter((book) => {
+        const cat = cleanCategory(book.category);
+        const matchesCat = activeCategory === "الكل" || cat === activeCategory;
+        if (!matchesCat) return false;
+
+        if (!q) return true;
+        const title = (book.title || "").toLowerCase();
+        const desc = (book.description || "").toLowerCase();
+        return title.includes(q) || desc.includes(q) || cat.toLowerCase().includes(q);
+      });
+    }
+
+    function revealCards() {
+      const cards = document.querySelectorAll(".book-card");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.06 }
+      );
+      cards.forEach((card, i) => {
+        card.style.transitionDelay = `${Math.min(i * 40, 280)}ms`;
+        observer.observe(card);
+      });
+    }
+
+    function renderBooks() {
+      const grid = document.getElementById("booksGrid");
+      const counter = document.getElementById("booksCounter");
+      const filtered = getFilteredBooks();
+
+      counter.textContent = `عدد المؤلفات المعروضة: ${filtered.length}`;
+      grid.innerHTML = "";
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 44px; background: var(--paper-card); border-radius: var(--radius); border: 1px solid var(--border); color: var(--ink-muted);">
+            لا توجد مؤلفات مطابقة للبحث أو التصنيف المحدد حالياً.
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach((book) => {
+        const cat = cleanCategory(book.category);
+        const drive = parseDriveLinks(book.google_drive_link);
+        const coverSrc = getBookDisplayCover(book);
+
+        const card = document.createElement("article");
+        card.className = "book-card";
+        card.innerHTML = `
+          <div>
+            <div class="book-cover-box">
+              <span class="book-cat-tag">${escapeHtml(cat)}</span>
+              <div class="card-edit-overlay">
+                <button type="button" class="card-mini-btn" data-card-edit="${book.id}">تعديل</button>
+                <button type="button" class="card-mini-btn del" data-card-del="${book.id}">حذف</button>
+              </div>
+              ${coverSrc ? `<img src="${escapeHtml(coverSrc)}" alt="${escapeHtml(book.title)}" loading="lazy" />` : ""}
+            </div>
+            <div class="book-body">
+              <h3 class="book-title">${escapeHtml(book.title)}</h3>
+              <div class="book-meta">
+                ${book.pages ? `<span>الصفحات: ${escapeHtml(book.pages)}</span>` : ""}
+                ${book.publish_date ? `<span>${escapeHtml(book.publish_date)}</span>` : ""}
+              </div>
+              <p class="book-desc">${escapeHtml(book.description || "")}</p>
+            </div>
+          </div>
+          <div class="book-body" style="padding-top: 0;">
+            <div class="book-actions">
+              ${
+                drive
+                  ? `
+                    <button type="button" class="book-btn book-btn-preview" data-preview-id="${book.id}">عرض الكتاب</button>
+                    <a href="${escapeHtml(drive.downloadUrl)}" target="_blank" rel="noopener noreferrer" class="book-btn book-btn-download">تحميل</a>
+                  `
+                  : ""
+              }
+              <button type="button" class="book-btn book-btn-details" data-details-id="${book.id}">التفاصيل</button>
+            </div>
+          </div>
+        `;
+
+        card.querySelector("[data-details-id]").addEventListener("click", () => openBookDetails(book));
+
+        const editBtn = card.querySelector("[data-card-edit]");
+        if (editBtn) {
+          editBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            openBookFormModal(book);
+          });
+        }
+
+        const delBtn = card.querySelector("[data-card-del]");
+        if (delBtn) {
+          delBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const pos = allBooks.findIndex(x => String(x.id) === String(book.id));
+            if (pos >= 0) {
+              allBooks.splice(pos, 1);
+              renderCategories(allBooks);
+              renderBooks();
+            }
+          });
+        }
+
+        const pendingBtn = card.querySelector("[data-pending-id]");
+        if (pendingBtn) {
+          pendingBtn.addEventListener("click", () => {
+            openBookDetails(book, "سيُتاح رابط القراءة والتحميل المباشر لهذا الكتاب قريباً.");
+          });
+        }
+
+        const previewBtn = card.querySelector("[data-preview-id]");
+        if (previewBtn && drive) {
+          previewBtn.addEventListener("click", () => openBookReader(book, drive));
+        }
+
+        grid.appendChild(card);
+      });
+
+      revealCards();
+    }
+
+    function openBookDetails(book, note = "") {
+      const modal = document.getElementById("bookModal");
+      const box = document.getElementById("modalBox");
+      const topLabel = document.getElementById("modalTopLabel");
+      const content = document.getElementById("modalContent");
+      const cat = cleanCategory(book.category);
+      const drive = parseDriveLinks(book.google_drive_link);
+      const coverSrc = getBookDisplayCover(book);
+
+      box.classList.remove("reader-mode", "reader-fullscreen", "small-box");
+      topLabel.textContent = "بطاقة التفاصيل الكاملة للمؤلف";
+      content.style.display = "block";
+
+      const extraFields = Object.entries(book)
+        .filter(([k, v]) => !["id", "title", "author", "category", "pages", "publish_date", "description", "cover_image", "google_drive_link"].includes(k) && String(v || "").trim() !== "");
+
+      content.innerHTML = `
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px; align-items: start;">
+          ${
+            coverSrc
+              ? `<img src="${escapeHtml(coverSrc)}" alt="${escapeHtml(book.title)}" style="width: 100%; border-radius: 14px; border: 1.5px solid var(--gold); box-shadow: var(--shadow-soft);" />`
+              : ""
+          }
+          <div>
+            <span class="hero-badge" style="margin-bottom: 10px;">${escapeHtml(cat)}</span>
+            <h3 class="modal-title">${escapeHtml(book.title)}</h3>
+
+            <div class="meta-chips-grid">
+              <div class="meta-chip">
+                <small>المؤلف</small>
+                <strong>${escapeHtml(book.author || "أحمد محيميد السابري")}</strong>
+              </div>
+              <div class="meta-chip">
+                <small>التصنيف</small>
+                <strong>${escapeHtml(cat)}</strong>
+              </div>
+              <div class="meta-chip">
+                <small>رقم الكتاب</small>
+                <strong>${escapeHtml(book.id ?? "—")}</strong>
+              </div>
+              ${book.pages ? `<div class="meta-chip">
+                <small>عدد الصفحات</small>
+                <strong>${escapeHtml(book.pages)}</strong>
+              </div>` : ""}
+              ${book.publish_date ? `<div class="meta-chip">
+                <small>تاريخ النشر / الإضافة</small>
+                <strong>${escapeHtml(book.publish_date)}</strong>
+              </div>` : ""}
+              ${drive ? `<div class="meta-chip">
+                <small>حالة النسخة الرقمية</small>
+                <strong>متاحة للقراءة والتحميل</strong>
+              </div>` : ""}
+              ${extraFields.map(([k, v]) => `
+                <div class="meta-chip">
+                  <small>${escapeHtml(k)}</small>
+                  <strong>${escapeHtml(v)}</strong>
+                </div>
+              `).join("")}
+            </div>
+
+            ${note ? `<div style="background: rgba(198,146,44,0.16); border: 1px solid var(--gold); padding: 10px 14px; border-radius: 10px; font-size: 0.92rem; margin-bottom: 12px;">${escapeHtml(note)}</div>` : ""}
+
+            ${book.description ? `<div class="modal-desc-box">${escapeHtml(book.description)}</div>` : ""}
+
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              ${
+                drive
+                  ? `
+                    <button type="button" class="btn btn-gold btn-sm" id="modalPreviewTrigger">عرض الكتاب مباشرة</button>
+                    <a href="${escapeHtml(drive.downloadUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">تحميل مباشر</a>
+                    <button type="button" class="btn btn-outline btn-sm" id="copyLinkBtn">نسخ رابط الكتاب</button>
+                  `
+                  : `<button type="button" class="btn btn-outline btn-sm" id="copyTitleBtn">نسخ اسم الكتاب</button>`
+              }
+              ${isEditUnlocked ? `<button type="button" class="btn btn-outline btn-sm" id="editThisBookBtn">تعديل هذا الكتاب</button>` : ""}
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("modalPreviewTrigger")?.addEventListener("click", () => openBookReader(book, drive));
+      document.getElementById("copyLinkBtn")?.addEventListener("click", (e) => {
+        navigator.clipboard?.writeText(drive.viewUrl);
+        e.target.textContent = "تم نسخ الرابط ✓";
+      });
+      document.getElementById("copyTitleBtn")?.addEventListener("click", (e) => {
+        navigator.clipboard?.writeText(book.title || "");
+        e.target.textContent = "تم نسخ العنوان ✓";
+      });
+      document.getElementById("editThisBookBtn")?.addEventListener("click", () => openBookFormModal(book));
+
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    }
+
+    function openBookReader(book, drive) {
+      const modal = document.getElementById("bookModal");
+      const box = document.getElementById("modalBox");
+      const topLabel = document.getElementById("modalTopLabel");
+      const content = document.getElementById("modalContent");
+
+      box.classList.add("reader-mode");
+      box.classList.remove("reader-fullscreen", "small-box");
+      topLabel.textContent = "القارئ المدمج للمؤلفات";
+      content.style.display = "flex";
+      content.style.flexDirection = "column";
+      content.style.flex = "1";
+
+      content.innerHTML = `
+        <div class="reader-toolbar">
+          <h3 class="serif" style="color: var(--heading); font-size: 1.45rem;">${escapeHtml(book.title)}</h3>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <button type="button" class="btn btn-outline btn-sm" id="toggleFullscreenBtn">ملء الشاشة</button>
+            <a href="${escapeHtml(drive.viewUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">فتح في نافذة مستقلة</a>
+            <a href="${escapeHtml(drive.downloadUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">تحميل الكتاب</a>
+          </div>
+        </div>
+        <iframe class="reader-frame" src="${escapeHtml(drive.previewUrl)}" allow="autoplay" title="${escapeHtml(book.title)}"></iframe>
+      `;
+
+      document.getElementById("toggleFullscreenBtn")?.addEventListener("click", (e) => {
+        const isFs = box.classList.toggle("reader-fullscreen");
+        e.target.textContent = isFs ? "تصغير النافذة" : "ملء الشاشة";
+      });
+
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    }
+
+    function openPasswordModal() {
+      const modal = document.getElementById("bookModal");
+      const box = document.getElementById("modalBox");
+      const topLabel = document.getElementById("modalTopLabel");
+      const content = document.getElementById("modalContent");
+
+      box.classList.remove("reader-mode", "reader-fullscreen");
+      box.classList.add("small-box");
+      topLabel.textContent = "الدخول إلى وضع التحرير";
+      content.style.display = "block";
+
+      content.innerHTML = `
+        <form id="passUnlockForm">
+          <h3 class="serif" style="color: var(--heading); font-size: 1.55rem; margin-bottom: 8px;">أدخل كلمة المرور</h3>
+          <p style="color: var(--ink-muted); font-size: 0.9rem; margin-bottom: 14px;">
+            بعد الدخول سيظهر زر التعديل على كل كتاب وتتمكن من اختيار صور الأغلفة وتنزيل ملف البيانات المحدث.
+          </p>
+          <div class="field-group" style="margin-bottom: 14px;">
+            <label>كلمة المرور</label>
+            <input type="password" id="adminPassInput" placeholder="••••" required autofocus />
+          </div>
+          <div id="passErrorMsg" style="color: var(--accent); font-size: 0.88rem; font-weight: 700; margin-bottom: 10px; display: none;">
+            كلمة المرور غير صحيحة.
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">فتح وضع التحرير</button>
+        </form>
+      `;
+
+      document.getElementById("passUnlockForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const entered = document.getElementById("adminPassInput").value;
+        if (entered === getAdminPassword()) {
+          closeBookModal();
+          setEditMode(true);
+        } else {
+          document.getElementById("passErrorMsg").style.display = "block";
+        }
+      });
+
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    }
+
+    function openChangePasswordModal() {
+      const modal = document.getElementById("bookModal");
+      const box = document.getElementById("modalBox");
+      const topLabel = document.getElementById("modalTopLabel");
+      const content = document.getElementById("modalContent");
+
+      box.classList.remove("reader-mode", "reader-fullscreen");
+      box.classList.add("small-box");
+      topLabel.textContent = "إعدادات الأمان";
+      content.style.display = "block";
+
+      content.innerHTML = `
+        <form id="changePassForm">
+          <h3 class="serif" style="color: var(--heading); font-size: 1.5rem; margin-bottom: 12px;">تغيير كلمة المرور</h3>
+          <div class="field-group" style="margin-bottom: 12px;">
+            <label>كلمة المرور الجديدة</label>
+            <input type="password" id="newPassInput" required />
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">حفظ كلمة المرور الجديدة</button>
+        </form>
+      `;
+
+      document.getElementById("changePassForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const val = document.getElementById("newPassInput").value.trim();
+        if (val) {
+          localStorage.setItem(PASS_STORAGE_KEY, val);
+          closeBookModal();
+        }
+      });
+
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    }
+
+    function openBookFormModal(bookToEdit = null) {
+      const modal = document.getElementById("bookModal");
+      const box = document.getElementById("modalBox");
+      const topLabel = document.getElementById("modalTopLabel");
+      const content = document.getElementById("modalContent");
+
+      box.classList.remove("reader-mode", "reader-fullscreen", "small-box");
+      topLabel.textContent = bookToEdit ? `تعديل كتاب: ${bookToEdit.title}` : "إضافة كتاب جديد (استخراج تلقائي للبيانات)";
+      content.style.display = "block";
+
+      const isNew = !bookToEdit;
+      const target = bookToEdit || {
+        id: allBooks.length ? Math.max(...allBooks.map(b => Number(b.id) || 0)) + 1 : 1,
+        title: "",
+        author: "أحمد محيميد السابري",
+        category: "",
+        pages: "",
+        publish_date: "",
+        cover_image: "",
+        google_drive_link: "",
+        description: ""
+      };
+
+      const initialPreview = getBookDisplayCover(target);
+
+      content.innerHTML = `
+        <form id="singleBookForm">
+          <div class="cover-picker-box">
+            <img id="coverPreviewThumb" class="cover-picker-thumb" src="${escapeHtml(initialPreview)}" alt="معاينة الغلاف" />
+            <div style="flex: 1 1 240px;">
+              <strong style="display: block; color: var(--heading); margin-bottom: 4px;">صورة الغلاف (اخترها من مجلد الصور)</strong>
+              <input type="file" id="coverFileInput" accept="image/*" style="margin-bottom: 6px;" />
+              <div id="coverPathLabel" style="font-size: 0.84rem; color: var(--ink-muted);">
+                المسار المسجل تلقائياً: <strong>${escapeHtml(target.cover_image || "لم يتم اختيار صورة بعد")}</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="admin-form-grid">
+            <div class="field-group">
+              <label>عنوان الكتاب</label>
+              <input type="text" id="edTitle" value="${escapeHtml(target.title)}" required />
+            </div>
+            <div class="field-group">
+              <label>التصنيف (يُستنتج تلقائياً من العنوان إذا تُرك فارغاً)</label>
+              <input type="text" id="edCategory" value="${escapeHtml(cleanCategory(target.category))}" placeholder="تلقائي حسب العنوان أو اكتب تصنيفك" />
+            </div>
+            <div class="field-group">
+              <label>عدد الصفحات (اختياري)</label>
+              <input type="text" id="edPages" value="${escapeHtml(target.pages)}" placeholder="يُستنتج تلقائياً إن وُجد" />
+            </div>
+            <div class="field-group">
+              <label>تاريخ النشر (يُضبط تلقائياً من تاريخ الإضافة إذا تُرك فارغاً)</label>
+              <input type="text" id="edDate" value="${escapeHtml(target.publish_date)}" placeholder="تلقائي" />
+            </div>
+            <div class="field-group" style="grid-column: 1 / -1;">
+              <label>رابط الكتاب على Google Drive</label>
+              <input type="text" id="edDrive" value="${escapeHtml(target.google_drive_link)}" placeholder="https://drive.google.com/file/d/.../view" />
+            </div>
+          </div>
+
+          <div class="field-group" style="margin-bottom: 16px;">
+            <label>التفاصيل والوصف الكامل للكتاب</label>
+            <textarea id="edDesc" rows="7" placeholder="اكتب أو الصق الوصف الكامل للكتاب هنا...">${escapeHtml(target.description)}</textarea>
+          </div>
+
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <button type="submit" class="btn btn-primary">حفظ التعديلات</button>
+            <button type="button" class="btn btn-gold" id="saveAndExportBtn">حفظ وتنزيل books.json مباشرة</button>
+          </div>
+        </form>
+      `;
+
+      let selectedCoverPath = target.cover_image || "";
+      let selectedDataUrl = null;
+
+      document.getElementById("coverFileInput").addEventListener("change", (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        selectedCoverPath = `images/${file.name}`;
+        document.getElementById("coverPathLabel").innerHTML = `المسار المسجل تلقائياً: <strong>${escapeHtml(selectedCoverPath)}</strong>`;
+
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          selectedDataUrl = ev.target.result;
+          document.getElementById("coverPreviewThumb").src = selectedDataUrl;
+        };
+        reader.readAsDataURL(file);
+      });
+
+      function applyFormChanges() {
+        const rawTitle = document.getElementById("edTitle").value.trim();
+        const rawCat = document.getElementById("edCategory").value.trim();
+        const rawPages = document.getElementById("edPages").value.trim();
+        const rawDate = document.getElementById("edDate").value.trim();
+        const rawDrive = document.getElementById("edDrive").value.trim();
+        const rawDesc = document.getElementById("edDesc").value.trim();
+
+        const updatedRecord = {
+          ...target,
+          title: rawTitle,
+          category: autoInferCategory(rawTitle, rawDesc, rawCat),
+          pages: autoInferPages(rawPages, rawDesc),
+          publish_date: autoInferPublishDate(rawDate, rawDesc),
+          google_drive_link: rawDrive,
+          description: rawDesc,
+          cover_image: selectedCoverPath
+        };
+
+        if (selectedDataUrl) {
+          tempCoverPreviews.set(String(updatedRecord.id), selectedDataUrl);
+        }
+
+        if (isNew) {
+          allBooks.push(updatedRecord);
+        } else {
+          const idx = allBooks.findIndex(x => String(x.id) === String(updatedRecord.id));
+          if (idx >= 0) allBooks[idx] = updatedRecord;
+        }
+
+        renderCategories(allBooks);
+        renderBooks();
+      }
+
+      document.getElementById("singleBookForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        applyFormChanges();
+        closeBookModal();
+      });
+
+      document.getElementById("saveAndExportBtn").addEventListener("click", () => {
+        const form = document.getElementById("singleBookForm");
+        if (!form.reportValidity()) return;
+        applyFormChanges();
+        downloadBooksJson();
+        closeBookModal();
+      });
+
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    }
+
+    function openSocialManagerModal() {
+      const modal = document.getElementById("bookModal");
+      const box = document.getElementById("modalBox");
+      const topLabel = document.getElementById("modalTopLabel");
+      const content = document.getElementById("modalContent");
+
+      box.classList.remove("reader-mode", "reader-fullscreen", "small-box");
+      topLabel.textContent = "إدارة وسائل التواصل والمنصات";
+      content.style.display = "block";
+
+      content.innerHTML = `
+        <form id="socialEditorForm" style="margin-bottom: 20px;">
+          <div class="admin-form-grid">
+            <div class="field-group">
+              <label>اسم المنصة أو العنوان (تظهر الأيقونة تلقائياً من الاسم)</label>
+              <input type="text" id="socLabel" placeholder="مثال: قناة يوتيوب، تيليغرام، واتساب، رقم الهاتف، البريد..." required />
+            </div>
+            <div class="field-group">
+              <label>الرابط أو الرقم أو البريد الإلكتروني</label>
+              <input type="text" id="socValue" placeholder="https://... أو +964... أو name@example.com" required />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-sm">إضافة وحفظ</button>
+        </form>
+
+        <h4 class="serif" style="color: var(--heading); font-size: 1.3rem; margin-bottom: 10px;">القائمة الحالية</h4>
+        <div>
+          ${socialLinks.length ? socialLinks.map((s, idx) => `
+            <div class="admin-list-item">
+              <div>
+                <strong>${escapeHtml(detectPlatformIcon(`${s.label} ${s.value}`))} ${escapeHtml(s.label)}</strong>
+                <span style="color: var(--ink-muted); font-size: 0.88rem;"> (${escapeHtml(s.value)})</span>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" data-del-soc="${idx}">حذف</button>
+            </div>
+          `).join("") : `<p style="color: var(--ink-muted);">لا توجد روابط مضافة حالياً.</p>`}
+        </div>
+      `;
+
+      document.getElementById("socialEditorForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const label = document.getElementById("socLabel").value.trim();
+        const value = document.getElementById("socValue").value.trim();
+        if (!label || !value) return;
+        socialLinks.push({ label, value });
+        saveSocialLinks();
+        openSocialManagerModal();
+      });
+
+      content.querySelectorAll("[data-del-soc]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.getAttribute("data-del-soc"));
+          socialLinks.splice(idx, 1);
+          saveSocialLinks();
+          openSocialManagerModal();
+        });
+      });
+
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    }
+
+    function downloadBooksJson() {
+      const cleanExport = allBooks.map(({ noor_url, ...rest }) => rest);
+      const blob = new Blob([JSON.stringify(cleanExport, null, 4)], { type: "application/json;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "books.json";
+      a.click();
+    }
+
+    function closeBookModal() {
+      const modal = document.getElementById("bookModal");
+      const box = document.getElementById("modalBox");
+      const content = document.getElementById("modalContent");
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      box.classList.remove("reader-mode", "reader-fullscreen", "small-box");
+      content.innerHTML = "";
+    }
+
+    document.getElementById("closeModal").addEventListener("click", closeBookModal);
+    document.getElementById("bookModal").addEventListener("click", (e) => {
+      if (e.target.id === "bookModal") closeBookModal();
+    });
+
+    document.getElementById("gearSettingsBtn").addEventListener("click", () => {
+      if (isEditUnlocked) {
+        setEditMode(false);
+      } else {
+        openPasswordModal();
+      }
+    });
+
+    document.getElementById("addBookBarBtn").addEventListener("click", () => openBookFormModal(null));
+    document.getElementById("manageSocialBarBtn").addEventListener("click", () => openSocialManagerModal());
+    document.getElementById("contactManageBtn").addEventListener("click", () => openSocialManagerModal());
+    document.getElementById("changePassBarBtn").addEventListener("click", () => openChangePasswordModal());
+    document.getElementById("downloadJsonBarBtn").addEventListener("click", downloadBooksJson);
+    document.getElementById("lockEditBarBtn").addEventListener("click", () => setEditMode(false));
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderBooks();
+    });
+
+    window.addEventListener("scroll", () => {
+      const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+      const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const pct = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+      document.getElementById("scrollProgress").style.width = `${pct}%`;
+    });
+
+    async function loadLibrary() {
+      const counter = document.getElementById("booksCounter");
+      loadSocialLinks();
+      try {
+        const res = await fetch("books.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("تعذر قراءة ملف books.json");
+        const data = await res.json();
+        allBooks = (Array.isArray(data) ? data : []).map((b) => ({ ...b, publish_date: String(b.publish_date || "").replace(/^[\s:：\u200e\u200f]+/, "") }));
+        renderCategories(allBooks);
+        renderBooks();
+      } catch (err) {
+        counter.textContent = "0 مؤلفات";
+        document.getElementById("booksGrid").innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 32px; background: var(--paper-card); border-radius: var(--radius); border: 1px solid var(--border); color: var(--accent);">
+            يرجى فتح الموقع عبر الخادم المحلي أو الاستضافة لعرض الكتب من ملف <strong>books.json</strong>.
+            <br />أو اختر الملف من جهازك للمعاينة: <input type="file" accept=".json,application/json" id="localBooks" />
+          </div>
+        `;
+        document.getElementById("localBooks").addEventListener("change", async (e) => {
+          try {
+            const data = JSON.parse(await e.target.files[0].text());
+            if (!Array.isArray(data)) throw new Error();
+            allBooks = data;
+            renderCategories(allBooks);
+            renderBooks();
+          } catch {
+            toast("تعذرت قراءة الملف، تأكد أنه books.json صحيح.");
+          }
+        });
+      }
+    }
+
+    // ═════════════════════ الطبقة الإبداعية ═════════════════════
+    const $ = (s, r = document) => r.querySelector(s);
+    const store = {
+      get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+      set(k, v) { try { localStorage.setItem(k, v); } catch {} }
+    };
+    const rand = (a, b) => a + Math.random() * (b - a);
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let still = reduced;
+    document.body.classList.toggle("still", still);
+
+    function toast(msg) {
+      $(".toast")?.remove();
+      const t = document.createElement("div");
+      t.className = "toast"; t.setAttribute("role", "status"); t.textContent = msg;
+      document.body.appendChild(t);
+      setTimeout(() => t.remove(), 3200);
+    }
+
+    /* ── افتتاحية الموشن جرافيك ── */
+    function playIntro() {
+      const intro = $("#intro"), photo = $(".in-photo"), img = $("img", photo);
+      let leaving = false, timer = 0, started = false, running = false, beats = 0, firstBeat = 0;
+      intro.style.animation = "none";                    // نلغي مؤقّت الأمان لأن السكربت يعمل
+      const done = () => { if (!intro.classList.contains("gone")) { intro.classList.add("gone"); toTop(); } };
+
+      function leave() {
+        if (leaving) return;
+        leaving = true; clearTimeout(timer); clearInterval(beats); clearTimeout(firstBeat);
+        if (reduced) { intro.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, fill: "forwards" }).onfinish = done; return; }
+
+        const from = photo.getBoundingClientRect();
+        const cx = from.left + from.width / 2, cy = from.top + from.height / 2;
+        const target = $(".portrait-crop"), to = target.getBoundingClientRect();
+        const visible = scrollY < 5 && to.top >= 0 && to.top + to.height / 2 < innerHeight;
+
+        for (let i = 0; i < 40; i++) spark(cx + rand(-90, 90), cy + rand(-90, 90));
+        intro.style.pointerEvents = "none";
+        for (const el of intro.querySelectorAll(".in-name,.in-sub,.in-skip,.in-rays"))
+          el.animate([{ opacity: 1 }, { opacity: 0, translate: "0 40px", filter: "blur(10px)" }], { duration: 500, fill: "forwards" });
+
+        // الصورة تطير إلى مكانها في الموقع، أو تكبر وتتلاشى إذا كان مكانها خارج الشاشة
+        photo.style.opacity = 1; photo.style.animation = "none";
+        for (const el of photo.querySelectorAll("svg,.in-ring")) el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 350, fill: "forwards" });
+        const move = visible
+          ? `translate(${to.left + to.width / 2 - cx}px, ${to.top + to.height / 2 - cy}px) scale(${to.width / from.width})`
+          : "scale(2.4)";
+        photo.animate(
+          [{ transform: "none", opacity: 1 }, { opacity: 1, offset: 0.8 }, { transform: move, opacity: 0 }],
+          { duration: 1100, easing: "cubic-bezier(.7,0,.2,1)", fill: "forwards" });
+        if (visible) $(".in-face", photo).animate([{ borderRadius: "50%" }, { borderRadius: "6%" }], { duration: 1100, fill: "forwards" });
+
+        // فتحة دائرية تتسع لتكشف الموقع
+        const bg = $(".in-bg"), max = Math.hypot(innerWidth, innerHeight), t0 = performance.now();
+        (function open(t) {
+          const k = Math.min(1, Math.max(0, t - t0) / 1200), r = max * k * k;
+          const mask = `radial-gradient(circle at ${cx}px ${cy}px, transparent ${r}px, #000 ${r + 70}px)`;
+          bg.style.webkitMaskImage = bg.style.maskImage = mask;
+          if (k < 1) requestAnimationFrame(open); else done();
+        })(t0);
+        setTimeout(done, 1700);
+      }
+
+      function beat() {
+        if (audible()) { const t = audio.currentTime; thump(t + 0.138, 0.6); thump(t + 0.345, 0.4); }
+        if (!reduced) photo.animate(
+          [{ transform: "scale(1)" }, { transform: "scale(1.09)", offset: 0.12 }, { transform: "scale(1)", offset: 0.22 },
+           { transform: "scale(1.05)", offset: 0.3 }, { transform: "scale(1)", offset: 0.4 }, { transform: "scale(1)" }],
+          { duration: 1150 });
+      }
+      function run() {
+        if (running || leaving) return;
+        running = true;
+        intro.classList.add("play");
+        if (reduced) for (const el of intro.querySelectorAll(".in-photo,.in-name,.in-sub")) el.style.opacity = 1;
+        firstBeat = setTimeout(() => { beat(); beats = setInterval(beat, 1150); }, 1100);
+        timer = setTimeout(leave, 5800);
+      }
+      function start() {
+        if (started) return;
+        started = true;
+        if (soundOn) ensureAudio();          // إن منع المتصفح الصوت تبدأ النبضات مع أول لمسة، دون إيقاف المشهد
+        run();
+      }
+
+      $(".in-skip").addEventListener("click", leave);
+      addEventListener("keydown", (e) => { if (e.key === "Escape") leave(); });
+      if (img.complete) start();                          // ننتظر الصورة قليلاً حتى لا تظهر فجأة
+      else { img.addEventListener("load", start); img.addEventListener("error", start); setTimeout(start, 1500); }
+    }
+
+    /* ── صوت النبض، مفعّل افتراضياً ── */
+    let audio = null, master = null, soundOn = store.get("alsabri_sound") !== "off";
+    function ensureAudio() {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      if (!audio) {
+        audio = new AC();
+        master = audio.createGain(); master.connect(audio.destination);
+        const delay = audio.createDelay(), fb = audio.createGain(), wet = audio.createGain();   // صدى خفيف كأنه في الهواء الطلق
+        delay.delayTime.value = 0.19; fb.gain.value = 0.25; wet.gain.value = 0.22;
+        master.connect(delay); delay.connect(fb).connect(delay); delay.connect(wet).connect(audio.destination);
+      }
+      if (soundOn && audio.state !== "running") audio.resume().catch(() => {});
+      return audio;
+    }
+    for (const ev of ["click", "touchend", "keydown", "pointerup"]) addEventListener(ev, () => { if (soundOn) ensureAudio(); }, true);
+
+    function tone(t, from, to, dur, vol, pan = 0, type = "sine") {
+      const o = audio.createOscillator(), g = audio.createGain();
+      o.type = type;
+      o.frequency.setValueAtTime(from, t);
+      o.frequency.exponentialRampToValueAtTime(to, t + dur);
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(vol, t + Math.min(0.02, dur / 3));
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      let out = o.connect(g);
+      if (audio.createStereoPanner) { const p = audio.createStereoPanner(); p.pan.value = pan; out = out.connect(p); }
+      out.connect(master); o.start(t); o.stop(t + dur + 0.02);
+    }
+    const audible = () => soundOn && audio && audio.state === "running" && !document.hidden;
+    function thump(t, vol) {
+      tone(t, 110, 42, 0.18, vol);
+      tone(t, 210, 70, 0.11, vol * 0.4, 0, "triangle");           // ليُسمع النبض في سماعات الهاتف
+    }
+
+    /* ── السماء: نجوم ويراعات ولمعات ── */
+    const back = $("#skyBack"), front = $("#skyFront");
+    const bx = back.getContext("2d"), fx = front.getContext("2d");
+    let W = 0, H = 0;
+    const bits = [];
+    let stars = [], shooting = null;
+
+    function resize() {
+      const d = Math.min(devicePixelRatio || 1, 2);
+      W = document.documentElement.clientWidth; H = innerHeight;
+      for (const c of [back, front]) {
+        c.width = W * d; c.height = H * d;
+        c.getContext("2d").setTransform(d, 0, 0, d, 0, 0);
+      }
+      stars = Array.from({ length: Math.min(190, W / 6 | 0) }, () => ({ x: rand(0, W), y: rand(0, H), r: rand(0.4, 1.7), p: rand(0, 7) }));
+      if (still) frame(0);
+    }
+
+    function spark(x, y) {
+      if (bits.length < 220) bits.push({ k: "s", x, y, vx: rand(-0.6, 0.6), vy: rand(-1, 0.2), s: rand(1, 3), life: 34, c: "#eec35c" });
+    }
+
+    function celestial(sky, t) {
+      const r = W < 600 ? 17 : 32;
+      const across = Math.max(0, Math.min(1, ((sky === "night" ? sun.hour + 360 : sun.hour + 180) % 360 - 90) / 180));   // من الشرق إلى الغرب
+      const narrow = W <= 880, x = narrow ? W * (across < 0.5 ? 0.09 : 0.91) : W * (0.37 + 0.06 * across), y = narrow ? 96 : 165 - Math.sin(Math.PI * across) * 40;
+      const night = sky === "night";
+      const col = { dawn: "#ffc9a0", day: "#ffd45c", dusk: "#ff8a4c", night: "#f4efd6" }[sky];
+      const g = bx.createRadialGradient(x, y, r * 0.6, x, y, r * 3.2);
+      g.addColorStop(0, col + "88"); g.addColorStop(1, col + "00");
+      bx.fillStyle = g; bx.beginPath(); bx.arc(x, y, r * 3.2, 0, 7); bx.fill();
+      bx.fillStyle = col; bx.beginPath(); bx.arc(x, y, r, 0, 7); bx.fill();
+      if (night) {
+        const p = (((Date.now() / 1000 - 947182440) / 86400) % 29.530588) / 29.530588;    // طور القمر الحقيقي
+        const waxing = p < 0.5, k = Math.cos(2 * Math.PI * p);
+        bx.fillStyle = "#2a2748"; bx.beginPath(); bx.arc(x, y, r, 0, 7); bx.fill();
+        bx.fillStyle = col; bx.beginPath();
+        bx.arc(x, y, r, -Math.PI / 2, Math.PI / 2, !waxing);
+        bx.ellipse(x, y, r * Math.abs(k), r, 0, Math.PI / 2, -Math.PI / 2, waxing ? k > 0 : k < 0);
+        bx.fill();
+      } else {
+        bx.strokeStyle = col + "66"; bx.lineWidth = 2;
+        for (let i = 0; i < 12; i++) {
+          const a = i * Math.PI / 6 + t / 9000;
+          bx.beginPath(); bx.moveTo(x + Math.cos(a) * r * 1.3, y + Math.sin(a) * r * 1.3);
+          bx.lineTo(x + Math.cos(a) * r * 1.8, y + Math.sin(a) * r * 1.8); bx.stroke();
+        }
+      }
+    }
+
+    function frame(t) {
+      const sky = document.body.dataset.sky, night = sky === "night";
+      bx.clearRect(0, 0, W, H); fx.clearRect(0, 0, W, H);
+      celestial(sky, t);
+      if (night) {
+        for (const s of stars) {
+          bx.fillStyle = `rgba(255,248,220,${0.35 + 0.6 * Math.abs(Math.sin(t / 900 + s.p))})`;
+          bx.beginPath(); bx.arc(s.x, s.y, s.r, 0, 7); bx.fill();
+        }
+        if (!shooting && Math.random() < 0.004) shooting = { x: rand(W * 0.3, W), y: rand(0, H * 0.35), life: 50 };
+        if (shooting) {
+          const s = shooting; s.x -= 11; s.y += 4.5; s.life--;
+          bx.strokeStyle = `rgba(255,244,200,${s.life / 50})`; bx.lineWidth = 2;
+          bx.beginPath(); bx.moveTo(s.x, s.y); bx.lineTo(s.x + 80, s.y - 33); bx.stroke();
+          if (s.life <= 0) shooting = null;
+        }
+        for (let i = 0; i < 18; i++) {                            // اليراعات
+          const x = (i * 137 + Math.sin(t / 2100 + i) * 60 + W) % W;
+          const y = H * 0.4 + ((i * 83) % (H * 0.6)) + Math.cos(t / 1700 + i * 2) * 30;
+          bx.fillStyle = `rgba(210,255,140,${0.15 + 0.5 * Math.abs(Math.sin(t / 600 + i))})`;
+          bx.beginPath(); bx.arc(x, y, 2.4, 0, 7); bx.fill();
+        }
+      }
+      for (let i = bits.length - 1; i >= 0; i--) {
+        const p = bits[i];
+        p.life--; p.x += p.vx; p.y += p.vy;
+        if (p.life <= 0) { bits.splice(i, 1); continue; }
+        fx.save(); fx.translate(p.x, p.y); fx.globalAlpha = Math.min(1, p.life / 40); fx.fillStyle = p.c;
+        fx.beginPath(); fx.arc(0, 0, p.s, 0, 7); fx.fill();
+        fx.restore();
+      }
+    }
+    function loop(t) {
+      if (!still) {
+        frame(t);
+      }
+      requestAnimationFrame(loop);
+    }
+
+    /* ── السماء حسب موقع الشمس الحقيقي في مكان الزائر ── */
+    const ZONES = {
+      Baghdad: [33.3, 44.4], Riyadh: [24.7, 46.7], Dubai: [25.2, 55.3], Kuwait: [29.4, 48], Qatar: [25.3, 51.5], Bahrain: [26.2, 50.6],
+      Muscat: [23.6, 58.4], Aden: [15.4, 44.2], Amman: [31.9, 35.9], Beirut: [33.9, 35.5], Damascus: [33.5, 36.3], Jerusalem: [31.8, 35.2],
+      Gaza: [31.5, 34.5], Hebron: [31.5, 35.1], Cairo: [30, 31.2], Khartoum: [15.6, 32.5], Tripoli: [32.9, 13.2], Tunis: [36.8, 10.2],
+      Algiers: [36.8, 3.1], Casablanca: [33.6, -7.6], Tehran: [35.7, 51.4], Istanbul: [41, 29], London: [51.5, -0.1], Paris: [48.9, 2.35],
+      Berlin: [52.5, 13.4], Amsterdam: [52.4, 4.9], Brussels: [50.8, 4.4], Madrid: [40.4, -3.7], Rome: [41.9, 12.5], Vienna: [48.2, 16.4],
+      Stockholm: [59.3, 18.1], Oslo: [59.9, 10.8], Copenhagen: [55.7, 12.6], Helsinki: [60.2, 24.9], Moscow: [55.8, 37.6],
+      New_York: [40.7, -74], Toronto: [43.7, -79.4], Detroit: [42.3, -83], Chicago: [41.9, -87.6], Denver: [39.7, -105], Los_Angeles: [34, -118.2],
+      Mexico_City: [19.4, -99.1], Sao_Paulo: [-23.5, -46.6], Buenos_Aires: [-34.6, -58.4], Johannesburg: [-26.2, 28],
+      Karachi: [24.9, 67], Kolkata: [22.6, 88.4], Calcutta: [22.6, 88.4], Shanghai: [31.2, 121.5], Tokyo: [35.7, 139.7],
+      Singapore: [1.35, 103.8], Kuala_Lumpur: [3.1, 101.7], Jakarta: [-6.2, 106.8], Sydney: [-33.9, 151.2], Melbourne: [-37.8, 145], Auckland: [-36.8, 174.8]
+    };
+    const zoneName = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    let place = ZONES[zoneName.split("/").pop()] || [/^Australia/.test(zoneName) ? -30 : 30, -new Date().getTimezoneOffset() / 4];
+    function sunAt(date) {
+      const R = Math.PI / 180, d = (date / 1000 - 946728000) / 86400;
+      const g = (357.529 + 0.98560028 * d) * R, L = (280.459 + 0.98564736 * d) * R + (1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * R;
+      const e = 23.439 * R, ra = Math.atan2(Math.cos(e) * Math.sin(L), Math.cos(L)), dec = Math.asin(Math.sin(e) * Math.sin(L));
+      const H = (280.46061837 + 360.98564736629 * d + place[1]) * R - ra, lat = place[0] * R;
+      return {
+        el: Math.asin(Math.sin(lat) * Math.sin(dec) + Math.cos(lat) * Math.cos(dec) * Math.cos(H)) / R,
+        hour: Math.atan2(Math.sin(H), Math.cos(H)) / R
+      };
+    }
+    function showSunTimes() {
+      const start = new Date(); start.setHours(0, 0, 0, 0);
+      let prev = sunAt(start).el, rise = "", set = "";
+      for (let m = 2; m <= 1440; m += 2) {
+        const t = new Date(start.getTime() + m * 60000), el = sunAt(t).el;
+        const txt = t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+        if (prev < -0.83 && el >= -0.83) rise = txt;
+        if (prev >= -0.83 && el < -0.83) set = txt;
+        prev = el;
+      }
+      $("#sunTimes").textContent = rise && set ? `🌅 الشروق ≈ ${rise}  •  🌇 الغروب ≈ ${set}` : "";
+    }
+    const SKIES = [["auto", "حسب وقتك الحقيقي", "🕰️"], ["dawn", "الفجر", "🌅"], ["day", "النهار", "☀️"], ["dusk", "الغروب", "🌇"], ["night", "الليل", "🌙"]];
+    let skyIndex = 0, sun = sunAt(new Date());
+    function applySky(say) {
+      const [key, name, icon] = SKIES[skyIndex];
+      sun = sunAt(new Date());
+      const real = sun.el > 8 ? "day" : sun.el > -6 ? (sun.hour < 0 ? "dawn" : "dusk") : "night";
+      document.body.dataset.sky = key === "auto" ? real : key;
+      $("#skyBtn").textContent = icon;
+      if (say) toast(`السماء: ${name}`);
+      if (still) frame(0);
+    }
+    $("#skyBtn").addEventListener("click", () => { skyIndex = (skyIndex + 1) % SKIES.length; applySky(true); });
+    setInterval(() => applySky(false), 60000);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) applySky(false); });
+
+    function syncSoundBtn() {
+      $("#soundBtn").textContent = soundOn ? "🔊" : "🔇";
+      $("#soundBtn").classList.toggle("on", soundOn);
+    }
+    $("#soundBtn").addEventListener("click", () => {
+      soundOn = !soundOn;
+      store.set("alsabri_sound", soundOn ? "on" : "off");
+      if (soundOn) { ensureAudio(); } else audio?.suspend();
+      syncSoundBtn();
+      toast(soundOn ? "الصوت مفعّل" : "تم إيقاف الصوت");
+    });
+    syncSoundBtn();
+    function syncMotionBtn() { $("#motionBtn").textContent = still ? "▶️" : "⏸️"; }
+    $("#motionBtn").addEventListener("click", () => {
+      still = !still; document.body.classList.toggle("still", still); syncMotionBtn();
+    });
+
+    let lastSpark = 0;
+    addEventListener("pointermove", (e) => {
+      if (!still && e.pointerType === "mouse" && performance.now() - lastSpark > 45) { spark(e.clientX, e.clientY); lastSpark = performance.now(); }
+    });
+    addEventListener("resize", resize);
+    document.addEventListener("pointerdown", (e) => {
+      const btn = e.target.closest(".btn,.cat-btn,.book-btn");
+      if (!btn) return;
+      const r = btn.getBoundingClientRect(), s = document.createElement("span");
+      s.className = "ripple";
+      s.style.cssText = `width:12px;height:12px;left:${e.clientX - r.left - 6}px;top:${e.clientY - r.top - 6}px`;
+      btn.appendChild(s); setTimeout(() => s.remove(), 600);
+    });
+
+    /* ── رحلة العراق: من الشمال (يمين) إلى الجنوب (يسار) ── */
+    (function iraq() {
+      const R = (x, y, w, h, f, extra = "") => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${extra}/>`;
+      const P = (d, f, extra = "") => `<path d="${d}" fill="${f}" ${extra}/>`;
+      const C = (x, y, r, f, extra = "") => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${extra}/>`;
+      const T = (x, y, t, size = 9, f = "#fff3d6") => `<text x="${x}" y="${y}" text-anchor="middle" direction="rtl" font-family="Tajawal,sans-serif" font-weight="800" font-size="${size}" fill="${f}" ${f === "#fff3d6" ? "" : 'class="name"'}>${t}</text>`;
+      const lamp = (x, y, w = 4, h = 6) => R(x, y, w, h, "#ffd56b", 'class="lamp"');
+      const arch = (x, y, w, h, f) => P(`M${x} ${y} v${-h + w / 2} q0 ${-w / 2} ${w / 2} ${-w / 2} q${w / 2} 0 ${w / 2} ${w / 2} v${h - w / 2}z`, f);
+      const mark = (name, info, body) => `<g class="spot" tabindex="0" role="button" aria-label="${name}" data-name="${name}" data-info="${info}">${body}</g>`;
+      const palm = (x, y, s, d) => {
+        let leaves = "";
+        for (const [ex, ey] of [[-62, 6], [-50, -26], [-18, -44], [20, -42], [52, -24], [62, 8]])
+          leaves += P(`M0 -104 Q${ex * 0.55} ${-104 + ey - 20} ${ex} ${-104 + ey + 14} Q${ex * 0.45} ${-104 + ey + 2} 0 -104Z`, "#1f5b3f");
+        return `<g transform="translate(${x} ${y}) scale(${s})"><g class="sway" style="animation-delay:${d}s">${P("M-6 0 Q-1 -55 -3 -104 L4 -104 Q6 -55 7 0Z", "#6b4426")}${leaves}${C(-6, -97, 5, "#c8782a")}${C(6, -96, 5, "#b4641f")}</g></g>`;
+      };
+      /* إنسان: يمشي ذهاباً وإياباً إن أُعطي مسافة */
+      const person = (x, y, robe, walk = 0, dur = 9, woman = false) => {
+        const body = (woman ? P("M0 -17 q-7 2 -7 17 h14 q0 -15 -7 -17z", robe) : P("M-4.5 -16 h9 l1.5 12 h-12z", robe) + P("M-3 -4 v4 M3 -4 v4", "none", 'stroke="#2a1d18" stroke-width="2"'))
+          + C(0, -20, 3.6, "#d9a577") + (woman ? P("M-4.5 -18 q0 -8 4.500 -8 q4.500 0 4.500 8 l-2 -3 q-2.500 -3 -5 0z", robe) : P("M-4 -22 q4 -5 8 0z", "#f4f0e6"));
+        return `<g transform="translate(${x} ${y})"><g ${walk ? `class="walk" style="--d:${walk}px;animation-duration:${dur}s"` : ""}><g class="${walk ? "step" : ""}">${body}</g></g></g>`;
+      };
+      const stall = (x, y, color, label, goods) => `<g transform="translate(${x} ${y})">${R(-24, -14, 48, 14, "#7a5230")}${goods}${P("M-30 -34 h60 l-5 9 h-50z", color)}${R(-26, -26, 2, 14, "#4a2f1a")}${R(24, -26, 2, 14, "#4a2f1a")}${T(0, -4, label, 8)}</g>`;
+
+      /* ── الأفق البعيد (يتحرك أبطأ) ── */
+      let far = "";
+      for (let x = -200, i = 0; x < 3900; x += 46, i++) {
+        const h = 22 + (i * 37) % 38;
+        far += R(x, 178 - h, 34, h + 20, "#8b6f8f");
+        if (i % 4 === 1) far += P(`M${x + 4} ${178 - h} q13 -22 26 0z`, "#8b6f8f");
+        if (i % 7 === 3) far += R(x + 14, 178 - h - 30, 5, 30, "#8b6f8f");
+        if (i % 2) far += lamp(x + 8, 184 - h, 3, 4) + lamp(x + 20, 194 - h, 3, 4);
+      }
+
+      /* ── الجنوب 0–900: البصرة والأهوار وأور ── */
+      const shanasheel = (x) => R(x, 118, 70, 74, "#c79a63") + R(x - 6, 124, 82, 34, "#7a4a28") + Array.from({ length: 6 }, (_, i) => arch(x - 2 + i * 13, 154, 9, 24, "#2f1c10") + lamp(x + i * 13, 136, 5, 12)).join("") + P(`M${x - 8} 124 h86 l-8 -8 h-70z`, "#5a3418") + arch(x + 28, 192, 14, 28, "#4a2c14");
+      let south = mark("شناشيل البصرة", "شرفات خشبية مزخرفة تميّز البيوت البصرية التراثية.", shanasheel(48) + shanasheel(142));
+      const mudhif = (x, s) => `<g transform="translate(${x} 198) scale(${s})">${P("M-50 0 q0 -62 50 -62 q50 0 50 62z", "#c9a45a")}${[-34, -17, 0, 17, 34].map(k => P(`M${k} 0 q0 -50 ${-k * 0.35} -60`, "none", 'stroke="#8a6a2e" stroke-width="2.500"')).join("")}${arch(-9, 0, 18, 30, "#5a421c")}${lamp(-4, -18, 8, 10)}</g>`;
+      south += mark("المضيف في الأهوار", "دار ضيافة تُبنى من القصب، وأهوار الجنوب على قائمة التراث العالمي منذ 2016.", mudhif(330, 1) + mudhif(430, 0.72));
+      south += mark("زقورة أور", "بناء سومري مدرّج في مدينة أور الأثرية قرب الناصرية.",
+        P("M540 192 L566 146 H754 L780 192Z", "#b5764a") + P("M588 146 L604 116 H716 L732 146Z", "#c4865a") + P("M628 116 L636 96 H684 L692 116Z", "#d29668")
+        + P("M640 192 L653 116 H667 L680 192Z", "#8f5a36") + Array.from({ length: 9 }, (_, i) => R(646 - i, 128 + i * 7, 28 + i * 2, 2, "#d9a577")).join(""));
+
+      /* ── بابل والمدائن 900–1800 ── */
+      const brickRow = (x, y, n, f) => Array.from({ length: n }, (_, i) => R(x + i * 11, y, 7, 7, f)).join("");
+      let babylon = mark("بوابة عشتار", "أشهر بوابات بابل بآجرّها الأزرق المزجج، وبابل على قائمة التراث العالمي منذ 2019.",
+        R(990, 92, 46, 100, "#1f5aa6") + R(1104, 92, 46, 100, "#1f5aa6") + R(1036, 116, 68, 76, "#2468b8") + arch(1052, 192, 36, 64, "#10233f")
+        + brickRow(990, 85, 4, "#1f5aa6") + brickRow(1106, 85, 4, "#1f5aa6") + brickRow(1038, 109, 6, "#2468b8")
+        + [112, 138, 164].map(y => [1002, 1018, 1116, 1132].map(x => R(x, y, 9, 11, "#e2b84a")).join("")).join(""));
+      babylon += mark("أسد بابل", "تمثال حجري شهير من آثار مدينة بابل.",
+        R(1210, 180, 86, 12, "#8a8076") + P("M1222 166 q18 -16 50 -6 q6 -14 16 -8 q8 8 -2 18 l-2 10 h-8 l-2 -8 h-34 l-6 8 h-8 l2 -12 q-14 2 -16 -14 q6 8 10 12z", "#5b544d") + P("M1232 180 l10 -9 h22 l10 9z", "#6f675e"));
+      babylon += mark("طاق كسرى", "إيوان ساساني في المدائن، من أكبر العقود المبنية بالآجر.",
+        R(1430, 98, 78, 94, "#c9945f") + R(1626, 118, 92, 74, "#c9945f") + R(1508, 98, 118, 94, "#d5a46d") + P("M1520 192 V150 Q1522 104 1567 102 Q1612 104 1614 150 V192Z", "#5f3a22")
+        + [0, 1, 2, 3].map(i => arch(1438 + i * 17, 142, 10, 26, "#8a5a36") + arch(1438 + i * 17, 186, 10, 30, "#8a5a36") + arch(1636 + i * 20, 170, 12, 34, "#8a5a36")).join(""));
+
+      /* ── سامراء وبغداد 1800–2700 ── */
+      let tower = "";
+      for (let i = 0; i < 6; i++) {
+        const w = 94 - i * 13, y = 182 - i * 22;
+        tower += P(`M${2625 - w / 2} ${y} L${2625 - w / 2 + 5} ${y - 22} H${2625 + w / 2 - 5} L${2625 + w / 2} ${y}Z`, i % 2 ? "#c09060" : "#a97b49") + P(`M${2625 - w / 2} ${y} L${2625 + w / 2} ${y - 12}`, "none", 'stroke="#7d552f" stroke-width="3"');
+      }
+      let middle = mark("ملوية سامراء", "مئذنة حلزونية من العصر العباسي، وسامراء الأثرية على قائمة التراث العالمي منذ 2007.", tower + R(2618, 36, 14, 14, "#a97b49"));
+      middle += mark("ساعة القشلة", "برج ساعة تراثي في بغداد يطل على دجلة من العهد العثماني.",
+        R(2392, 150, 120, 42, "#b98457") + [0, 1, 2, 3, 4, 5].map(i => arch(2400 + i * 19, 192, 11, 28, "#5f3a22")).join("") + R(2438, 74, 30, 78, "#c99a68") + P("M2434 74 l19 -24 l19 24z", "#3f6d78")
+        + C(2453, 94, 11, "#fff6dc", 'stroke="#5a3418" stroke-width="2"') + P("M2453 94 v-7 M2453 94 h6", "none", 'stroke="#222" stroke-width="1.600"') + lamp(2449, 116, 8, 14));
+      middle += mark("المدرسة المستنصرية", "مدرسة عباسية عريقة في بغداد تعود إلى القرن الثالث عشر.",
+        R(2218, 130, 150, 62, "#c69463") + R(2270, 112, 46, 80, "#d3a373") + arch(2279, 192, 28, 66, "#4f2f1a") + [2226, 2246, 2326, 2346].map(x => arch(x, 160, 13, 24, "#6e4426") + arch(x, 190, 13, 22, "#6e4426") + lamp(x + 4, 146, 5, 8)).join("") + brickRow(2218, 124, 14, "#c69463"));
+      middle += mark("بيوت الشناشيل البغدادية", "بيوت تراثية بشرفات خشبية تطل على الأزقة.", [1850, 1925, 2000].map((x, i) => `<g transform="translate(${x} ${i % 2 * 8}) scale(.9)">${shanasheel(0).replace(/y="118"/, 'y="118"')}</g>`).join("").replace(/<g transform="translate\((\d+) (\d+)\) scale\(\.9\)">/g, '<g transform="translate($1 $2) translate(0 19) scale(.9)">'));
+
+      /* ── الشمال 2700–3600: الحضر والموصل وأربيل ── */
+      let north = mark("مدينة الحضر", "مدينة أثرية محصنة، على قائمة التراث العالمي منذ 1985.",
+        R(2740, 182, 130, 10, "#b8905c") + [0, 1, 2, 3, 4, 5].map(i => R(2750 + i * 21, 120, 8, 62, "#d7b078") + R(2747 + i * 21, 116, 14, 5, "#b8905c")).join("") + P("M2744 116 L2808 90 L2872 116Z", "#c9a06a"));
+      /* الحدباء: بدن واحد مائل بأحزمة زخرفية */
+      const hadba = P("M2989 158 C2993 125 3006 105 3000 58 L3012 56 C3022 105 3008 128 3006 158Z", "#bd8656")
+        + [72, 88, 104, 120, 136, 150].map(y => { const x = 2990 + Math.sin((158 - y) / 100 * Math.PI) * 11; return P(`M${x} ${y} h16`, "none", 'stroke="#8a5a36" stroke-width="3"'); }).join("")
+        + R(2996, 53, 20, 5, "#8a5a36") + R(3001, 43, 10, 10, "#bd8656") + P("M2999 43 q7 -13 14 0z", "#8a5a36");
+      north += mark("منارة الحدباء وجامع النوري", "أُعيد افتتاحهما في الموصل في أيلول 2025 بعد إعادة البناء.",
+        R(2981, 156, 34, 36, "#a97048") + hadba + R(2915, 156, 66, 36, "#d8c3a0") + P("M2928 156 q-2 -32 20 -40 q22 8 20 40z", "#3f8f6f") + [2921, 2941, 2961].map(x => arch(x, 190, 12, 22, "#6e4426") + lamp(x + 4, 174, 4, 7)).join(""));
+      north += mark("قلعة أربيل", "تلّ مأهول منذ آلاف السنين، على قائمة التراث العالمي منذ 2014.",
+        P("M3130 192 Q3180 128 3230 122 H3420 Q3470 128 3520 192Z", "#a58258") + R(3212, 90, 228, 34, "#cf9f6a") + Array.from({ length: 14 }, (_, i) => R(3215 + i * 16, 84 + i % 3 * 3, 13, 40 - i % 3 * 3, i % 2 ? "#c48f5c" : "#d9ac77") + arch(3218 + i * 16, 116, 6, 14, "#5f3a22") + (i % 2 ? lamp(3219 + i * 16, 96, 4, 6) : "")).join("") + arch(3314, 124, 22, 30, "#4f2f1a"));
+
+      /* ── الجسر وسياراته ── */
+      const car = (c, delay) => `<g class="car" style="animation-delay:${delay}s">${P("M0 0 v-6 l5 -1 l4 -6 h11 l5 6 l6 2 v5z", c)}${C(7, 1, 3, "#1c1c1c")}${C(24, 1, 3, "#1c1c1c")}${lamp(29, -5, 3, 3)}</g>`;
+      const bridge = `<g transform="translate(2085 0)">${R(0, 196, 130, 6, "#9a7f62")}${[8, 48, 88].map(x => P(`M${x} 232 v-22 q17 -14 34 0 v22 h-7 v-16 q-10 -9 -20 0 v16z`, "#c2a581")).join("")}<svg x="0" y="170" width="130" height="34"><g transform="translate(0 25)">${car("#c0392b", 0)}${car("#e2b84a", -3.500)}</g></svg></g>`;
+
+      /* ── الناس والباعة ── */
+      const books = Array.from({ length: 9 }, (_, i) => R(-20 + i * 4.500, -22 + i % 3, 3.500, 9 - i % 3, ["#a8323e", "#253561", "#c6922c"][i % 3])).join("");
+      const tea = R(-12, -24, 11, 10, "#c9c9cf") + P("M-1 -21 l6 -4", "none", 'stroke="#c9c9cf" stroke-width="2"') + [8, 14].map(x => R(x, -19, 4, 5, "#b5651d")).join("") + `<g class="steam">${P("M-7 -27 q-4 -5 0 -9 q4 -5 0 -9", "none", 'stroke="#fff" stroke-width="1.600" opacity=".7"')}</g>`;
+      const fruits = [-18, -10, -2, 6, 14].map((x, i) => C(x, -17, 4, ["#e67e22", "#c0392b", "#e2b84a"][i % 3])).join("");
+      const cloth = [-20, -8, 4, 16].map((x, i) => R(x - 2, -22, 9, 8, ["#8e44ad", "#16a085", "#c0392b", "#d35400"][i])).join("");
+      let people = stall(2180, 202, "#253561", "كتب المتنبي", books) + stall(2540, 202, "#a8323e", "جايخانة", tea) + stall(3085, 202, "#16756b", "سوق", fruits) + stall(880, 202, "#8e5a2a", "تمور", fruits) + stall(3555, 202, "#5b3a78", "أقمشة", cloth) + stall(1360, 202, "#1f5aa6", "حرف", cloth);
+      const robes = ["#f4f0e6", "#2d3a63", "#7c2f3a", "#2f6b4f", "#5b4a3a", "#1d1d28", "#b9792a"];
+      let k = 0;
+      for (const base of [20, 230, 470, 790, 920, 1160, 1320, 1700, 1790, 2060, 2210, 2290, 2500, 2570, 2690, 2890, 3050, 3105, 3170, 3470, 3520]) {
+        const woman = k % 3 === 1;
+        people += person(base, 203 + k % 3, woman ? ["#1d1d28", "#3a2148", "#5a1e2c"][k % 3] : robes[k % robes.length], k % 4 === 3 ? 0 : 30 + (k * 17) % 55, 7 + k % 6, woman);
+        if (k % 5 === 0) people += person(base + 10, 204, robes[(k + 3) % robes.length], 30 + (k * 17) % 55, 7 + k % 6) ;
+        k++;
+      }
+      people += person(2552, 201, "#f4f0e6") + person(2192, 201, "#5b4a3a") + person(3098, 201, "#2d3a63", 0, 9, true);
+      const fisher = (x) => `<g transform="translate(${x} 206)">${P("M-18 6 h36 l-6 8 h-24z", "#5a3a22")}${person(0, 6, "#2f6b4f")}<g class="net">${P("M6 -8 L44 14 L22 26Z", "none", 'stroke="#f4f0e6" stroke-width=".8"')}${P("M6 -8 L36 20 M6 -8 L29 23 M26 6 L15 17 M36 11 L21 23", "none", 'stroke="#f4f0e6" stroke-width=".6"')}</g></g>`;
+      people += fisher(560) + fisher(2760);
+
+      /* ── الملاحة ── */
+      const rower = (x, c) => `${C(x, -17, 4, "#d9a577")}${P(`M${x - 5} -13 h10 l2 13 h-14z`, c)}<g class="oar" style="transform-origin:${x}px -8px">${P(`M${x} -8 l16 22`, "none", 'stroke="#4a2f1a" stroke-width="2.200"')}</g>`;
+      const wake = (x) => `<g class="wake">${P(`M${x} 12 h-26 M${x - 6} 17 h-34`, "none", 'stroke="#dff4f6" stroke-width="1.500" opacity=".65"')}</g>`;
+      const mashoof = rower(55, "#7c2f3a") + rower(105, "#2d3a63") + P("M0 -8 Q10 12 45 12 H120 Q160 11 176 -18 Q148 2 118 2 H46 Q20 2 0 -8Z", "#241510") + C(28, -6, 4, "#ffd36b") + C(28, -6, 10, "#ffd36b", 'class="lamp" opacity=".3"') + wake(8);
+      const balam = rower(40, "#2f6b4f") + person(72, 3, "#1d1d28", 0, 9, true) + person(88, 3, "#f4f0e6") + P("M4 -3 Q14 14 36 14 H104 Q124 13 134 -6 Q104 4 70 4 Q34 4 4 -3Z", "#8a4f2a") + P("M12 3 H126", "none", 'stroke="#e2b84a" stroke-width="2"') + wake(10);
+      const quffa = `<g class="spin">${rower(0, "#b9792a")}${P("M-26 -3 Q-24 18 0 18 Q24 18 26 -3 Q0 5 -26 -3Z", "#3a2a1c")}${P("M-22 4 Q0 12 22 4 M-18 11 Q0 17 18 11", "none", 'stroke="#8a6a44" stroke-width="1.500"')}</g>`;
+      const ferry = person(40, 0, "#253561") + person(54, 0, "#5a1e2c", 0, 9, true) + person(68, 0, "#f4f0e6") + person(84, 0, "#2f6b4f") + person(98, 0, "#1d1d28", 0, 9, true) + R(22, -34, 100, 4, "#c6922c") + R(26, -30, 2, 30, "#5a3a22") + R(116, -30, 2, 30, "#5a3a22") + P("M4 -2 H146 L132 15 H20Z", "#e9e0cc") + P("M12 7 H140", "none", 'stroke="#a8323e" stroke-width="3"') + [34, 62, 90, 118].map(x => lamp(x, -28, 4, 4)).join("") + wake(14);
+      /* كل قارب مرسوم مرتين بفارق عرض المشهد ليعبر من طرف إلى طرف دون انقطاع */
+      const sail = (body, y, dur, delay, flip) => {
+        const one = `<g class="bob"><g ${flip ? 'transform="scale(-1 1)"' : ""}>${body}</g></g>`;
+        return `<g transform="translate(0 ${y})"><g class="voyage${flip ? " back" : ""}" style="animation-duration:${dur}s;animation-delay:${delay}s">${one}<g transform="translate(-3600 0)">${one}</g><g transform="translate(3600 0)">${one}</g></g></g>`;
+      };
+      const fleet = sail(mashoof, 222, 190, -20) + sail(ferry, 228, 240, -95, true) + sail(balam, 238, 170, -70) + sail(mashoof, 244, 215, -140, true) + sail(quffa, 234, 270, -180) + sail(balam, 224, 200, -115, true) + sail(quffa, 242, 300, -55) + sail(mashoof, 232, 180, -105);
+      const glitter = Array.from({ length: 70 }, (_, i) => `<path class="glit" style="animation-delay:${-(i % 13) * 0.27}s" d="M${(i * 211) % 3560 + 10} ${212 + (i * 29) % 44} h${6 + i % 4 * 3}" stroke="#fff3d6" stroke-width="1.4" fill="none"/>`).join("");
+      const fish = [380, 1240, 1980, 2940, 3330].map((x, i) => `<g transform="translate(${x} ${232 + i % 3 * 6})"><g class="fish" style="animation-delay:${-i * 2.3}s"><path d="M-9 0 Q0 -7 8 0 Q0 7 -9 0Z M-9 0 L-15 -5 V5Z" fill="#cfe3e6"/></g></g>`).join("");
+      const wave = (y, color, o, d) => {
+        let p = `M-120 ${y}`;
+        for (let x = -120; x < 3720; x += 120) p += ` q30 -9 60 0 t60 0`;
+        return `<path class="wave" style="animation-duration:${d}s" d="${p} V270 H-120Z" fill="${color}" opacity="${o}"/>`;
+      };
+      const reeds = (x, n) => Array.from({ length: n }, (_, i) => `<g class="sway" style="animation-delay:${-i * 0.4}s">${P(`M${x + i * 9} 262 q${i % 3 * 3 - 3} -30 ${i % 2 * 6 - 3} -${36 + (i * 17) % 34}`, "none", 'stroke="#6f7f35" stroke-width="3"')}</g>`).join("");
+      const palms = [20, 262, 300, 500, 795, 845, 940, 1180, 1330, 1395, 1750, 1815, 2105, 2200, 2560, 2690, 2885, 3095, 3140, 3565].map((x, i) => palm(Math.min(3540, Math.max(60, x)), 194 + i % 3 * 4, 0.55 + (i * 7 % 5) * 0.11, -(i % 6))).join("");
+
+      const svg = $("#landscape");
+      svg.setAttribute("viewBox", "0 0 3600 260");
+      svg.removeAttribute("preserveAspectRatio");
+      svg.removeAttribute("aria-hidden");
+      svg.innerHTML = `<g class="far" opacity=".4">${far}</g>
+        ${P("M0 188 Q450 164 900 188 T1800 184 T2700 188 T3600 188 V260 H0Z", "#a88a50")}
+        ${palms}${south}${babylon}${middle}${north}
+        ${wave(206, "#2f7f93", 0.95, 9)}${bridge}${people}
+        ${wave(220, "#277086", 0.55, 7)}${glitter}${fish}${fleet}
+        ${wave(248, "#17485f", 0.85, 11)}${reeds(250, 12)}${reeds(430, 10)}${reeds(1960, 7)}${reeds(3440, 8)}`;
+
+      /* ── الانسياب: كاميرا هادئة تتنقل من الشمال إلى الجنوب بلا نهاية ── */
+      const wrap = $(".scene-wrap"), scene = $(".scene"), card = $("#spotCard");
+      const track = document.createElement("div");
+      track.className = "scene-track";
+      scene.appendChild(track);
+      track.appendChild(svg);
+      const copies = Math.max(screen.width, innerWidth) > 2200 ? 2 : 1;
+      for (let i = 0; i < copies; i++) {
+        const twin = svg.cloneNode(true);
+        twin.removeAttribute("id"); twin.setAttribute("aria-hidden", "true"); twin.setAttribute("id", "landscape");
+        twin.querySelectorAll("[tabindex]").forEach((n) => n.removeAttribute("tabindex"));
+        track.appendChild(twin);
+      }
+      let width = 0, cam = 0, last = 0, speed = 0, held = 0, onScreen = true, drag = null, moved = false, fling = 0, cardTimer = 0;
+      const wrapPos = (v) => ((v % width) + width) % width;
+      const paint = () => track.style.transform = `translate3d(${-cam}px,0,0)`;
+      function measure() {
+        const next = svg.getBoundingClientRect().width;
+        if (!next) return;
+        /* نبدأ من بغداد */
+        cam = width ? cam / width * next : (2430 / 3600 * next - scene.clientWidth / 2);
+        width = next; cam = wrapPos(cam); paint();
+      }
+      addEventListener("resize", () => requestAnimationFrame(measure));
+      requestAnimationFrame(measure);
+      function frame(now) {
+        const dt = Math.min(64, now - (last || now)) / 1000;
+        last = now;
+        if (width && onScreen && !document.hidden) {
+          if (!drag) {
+            const auto = !still && Date.now() > held ? (innerWidth <= 880 ? 20 : 28) : 0;
+            speed = still ? 0 : speed + (auto - speed) * Math.min(1, dt * 1.2);
+            fling *= Math.pow(0.04, dt);
+            const step = -speed * dt + fling * dt;
+            if (Math.abs(step) > 0.01) { cam = wrapPos(cam + step); paint(); }
+          }
+        }
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+      new IntersectionObserver((en) => { onScreen = en[0].isIntersecting; wrap.classList.toggle("off", !onScreen); }).observe(wrap);
+
+      scene.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, px: e.clientX, t: performance.now() }; moved = false; fling = 0; speed = 0; });
+      addEventListener("pointermove", (e) => {
+        if (!drag) return;
+        if (Math.abs(e.clientX - drag.x) > 6) moved = true;
+        const now = performance.now(), dx = e.clientX - drag.px;
+        fling = -dx / Math.max(8, now - drag.t) * 1000;
+        drag.px = e.clientX; drag.t = now;
+        cam = wrapPos(cam - dx); paint();
+      });
+      const release = () => { if (drag) { if (!moved || performance.now() - drag.t > 120) fling = 0; fling = Math.max(-1600, Math.min(1600, fling)); drag = null; held = Date.now() + 1800; } };
+      addEventListener("pointerup", release);
+      addEventListener("pointercancel", release);
+
+      /* لمس المعلم يعرّف به، ولمس الماء يطلق شمعة */
+      function show(spot) {
+        card.innerHTML = `<b>${spot.dataset.name}</b>${spot.dataset.info}`;
+        card.hidden = false; held = Date.now() + 6000;
+        clearTimeout(cardTimer); cardTimer = setTimeout(() => card.hidden = true, 6500);
+      }
+      const NS = "http://www.w3.org/2000/svg";
+      function candle(target, x, y) {
+        const g = document.createElementNS(NS, "g");
+        g.setAttribute("transform", `translate(${x} ${y})`);
+        g.innerHTML = `<circle class="ripple" r="10"/><g class="candle"><g class="bob"><circle r="13" fill="#ffc45a" opacity=".28" class="scene-glow"/><path d="M-9 2 H9 L5 8 H-5Z" fill="#8a5a2e"/><rect x="-1.5" y="-4" width="3" height="6" fill="#fff3d6" class="scene-glow"/><path class="flame" d="M0 -4 q-4 -5 0 -11 q4 6 0 11z" fill="#ffb238"/></g></g>`;
+        target.appendChild(g);
+        setTimeout(() => g.remove(), 22000);
+      }
+      scene.addEventListener("click", (e) => {
+        if (moved) return;
+        const spot = e.target.closest(".spot");
+        if (spot) return show(spot);
+        card.hidden = true;
+        const target = e.target.closest("svg");
+        if (!target) return;
+        const r = target.getBoundingClientRect(), y = (e.clientY - r.top) / r.height * 260;
+        if (y > 202) candle(target, (e.clientX - r.left) / r.width * 3600, y);
+      });
+      scene.addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("spot")) { e.preventDefault(); show(e.target); } });
+    })();
+
+    /* ── الكتابة المتحركة ── */
+    (function typeRoles() {
+      const words = ["محامٍ وباحث في القانون", "صحفي وكاتب", "باحث في التراث العربي", "محبٌّ للفلسفة والأدب", "مصمم ومصور ومبرمج"];
+      const el = $("#roleText");
+      let w = 0, n = 0, dir = 1;
+      (function step() {
+        if (still) { el.textContent = words[w]; return setTimeout(step, 900); }
+        n += dir;
+        el.textContent = words[w].slice(0, n);
+        let wait = dir > 0 ? 85 : 40;
+        if (n >= words[w].length) { dir = -1; wait = 1700; }
+        else if (n <= 0) { dir = 1; w = (w + 1) % words.length; wait = 300; }
+        setTimeout(step, wait);
+      })();
+    })();
+
+    /* ── ميلان الصورة ── */
+    const portrait = $(".classic-portrait-wrap");
+    portrait.addEventListener("pointermove", (e) => {
+      if (still) return;
+      const r = portrait.getBoundingClientRect();
+      portrait.style.transform = `perspective(900px) rotateY(${((e.clientX - r.left) / r.width - 0.5) * 14}deg) rotateX(${-((e.clientY - r.top) / r.height - 0.5) * 12}deg)`;
+    });
+    portrait.addEventListener("pointerleave", () => portrait.style.transform = "");
+
+    /* ── بطاقة الحكمة (من التراث العربي) ── */
+    const WISDOM = [
+      ["وَخَيرُ جَليسٍ في الزَمانِ كِتابُ", "المتنبي"],
+      ["العِلمُ صَيدٌ وَالكِتابَةُ قَيدُهُ", "يُنسب إلى الإمام الشافعي"],
+      ["الكتابُ وعاءٌ مُلئ علماً، وظَرفٌ حُشي ظَرفاً", "الجاحظ"],
+      ["وَمَن لَم يَذُق مُرَّ التَعَلُّمِ ساعَةً • تَجَرَّعَ ذُلَّ الجَهلِ طولَ حَياتِهِ", "يُنسب إلى الإمام الشافعي"]
+    ];
+    let wi = 0;
+    $("#wisdom").addEventListener("click", () => {
+      const card = $("#wisdom");
+      card.classList.add("flip");
+      setTimeout(() => {
+        wi = (wi + 1) % WISDOM.length;
+        $("#wisdomText").textContent = WISDOM[wi][0];
+        $("#wisdomBy").textContent = `${WISDOM[wi][1]} — المس البطاقة لحكمة أخرى`;
+        card.classList.remove("flip");
+      }, 420);
+    });
+
+    /* ── كوكبة المعارف: كل نجمة تبحث في المكتبة ── */
+    function goSearch(term) {
+      activeCategory = "الكل"; searchQuery = term; $("#searchInput").value = term;
+      renderCategories(allBooks); renderBooks();
+      $("#library").scrollIntoView({ behavior: "smooth" });
+    }
+    (function orbit() {
+      const box = $("#orbit");
+      const items = [["قانون", "⚖️"], ["تراث", "🏛️"], ["أدب", "✒️"], ["فلسفة", "🦉"], ["تاريخ", "📜"], ["شعر", "🪶"]];
+      const NS = "http://www.w3.org/2000/svg";
+      box.insertAdjacentHTML("afterbegin", `<svg viewBox="0 0 100 100" aria-hidden="true">
+        <g class="ring"><circle cx="50" cy="50" r="47" fill="none" stroke="#c6922c" stroke-width=".5" stroke-dasharray="1 3"/><text x="50" y="4.5" font-size="4" text-anchor="middle" fill="#c6922c">✦</text><text x="50" y="99" font-size="4" text-anchor="middle" fill="#c6922c">✦</text></g>
+        <g class="ring rev"><circle cx="50" cy="50" r="38" fill="none" stroke="#c6922c" stroke-width=".35" stroke-dasharray="8 2 1 2"/></g>
+        <g class="ring"><circle cx="50" cy="50" r="19" fill="none" stroke="#a8323e" stroke-width=".7" stroke-dasharray="12 6"/></g>
+        <g class="links"></g></svg>`);
+      const links = $(".links", box);
+      const make = (tag, attrs) => {
+        const el = document.createElementNS(NS, tag);
+        for (const k in attrs) el.setAttribute(k, attrs[k]);
+        return links.appendChild(el);
+      };
+      const parts = items.map(([name, icon]) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "node"; b.innerHTML = `<em>${icon}</em>${name}`;
+        b.addEventListener("click", () => goSearch(name));
+        box.appendChild(b);
+        return { b, line: make("line", { x1: 50, y1: 50, stroke: "#c6922c", "stroke-width": 0.4 }), dot: make("circle", { r: 1.1, fill: "#ffcf5a" }), trail: make("circle", { r: 0.7, fill: "#ff8f6b" }) };
+      });
+      let angle = -Math.PI / 2, last = 0, flow = 0, visible = false, hover = false, drag = null;
+      function place(t) {
+        const dt = Math.min(50, t - last); last = t;
+        if (!still && visible) {
+          if (!hover && drag === null) angle += dt * 0.00022;
+          flow += dt * 0.00045;
+        }
+        parts.forEach((p, i) => {
+          const a = angle + i / parts.length * Math.PI * 2, x = 50 + 38 * Math.cos(a), y = 50 + 38 * Math.sin(a);
+          p.b.style.left = x + "%"; p.b.style.top = y + "%";
+          p.line.setAttribute("x2", x); p.line.setAttribute("y2", y);
+          for (const [el, lag] of [[p.dot, 0], [p.trail, 0.09]]) {
+            const k = (flow + i * 0.17 - lag + 1) % 1;
+            el.setAttribute("cx", 50 + (x - 50) * k); el.setAttribute("cy", 50 + (y - 50) * k);
+          }
+        });
+      }
+      (function spin(t) { if (visible) place(t || 0); else last = t || 0; requestAnimationFrame(spin); })(0);
+      place(0);
+      new IntersectionObserver((en) => visible = en[0].isIntersecting).observe(box);
+      box.addEventListener("pointerover", (e) => hover = !!e.target.closest(".node"));
+      box.addEventListener("pointerleave", () => { hover = false; drag = null; });
+      box.addEventListener("focusin", () => hover = true);
+      box.addEventListener("focusout", () => hover = false);
+      box.addEventListener("pointerdown", (e) => { if (!e.target.closest(".node")) drag = e.clientX; });
+      box.addEventListener("pointermove", (e) => { if (drag !== null) { angle += (e.clientX - drag) * 0.008; drag = e.clientX; } });
+      addEventListener("pointerup", () => drag = null);
+    })();
+
+    /* ── الظهور عند التمرير ── */
+    const seen = new IntersectionObserver((entries) => entries.forEach((en) => {
+      if (!en.isIntersecting) return;
+      en.target.classList.add("in"); seen.unobserve(en.target);
+      en.target.querySelectorAll("[data-count]").forEach(countUp);
+    }), { threshold: 0.12 });
+    document.querySelectorAll(".section-head,.about-card,.contact-card,.stats,.wisdom,.orbit").forEach((el) => { el.classList.add("reveal"); seen.observe(el); });
+
+    function countUp(el) {
+      const end = Number(el.dataset.count) || 0, t0 = performance.now();
+      (function tick(t) {
+        const k = Math.min(1, Math.max(0, t - t0) / 1300);
+        el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))).toLocaleString("en-US");
+        if (k < 1) requestAnimationFrame(tick);
+      })(t0);
+    }
+    function updateStats() {
+      const digits = (v) => Number(String(v || "").replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d)).match(/\d+/)?.[0] || 0);
+      const vals = [allBooks.length, new Set(allBooks.map(b => cleanCategory(b.category))).size, allBooks.reduce((s, b) => s + digits(b.pages), 0)];
+      document.querySelectorAll("#stats b").forEach((el, i) => { el.dataset.count = vals[i]; countUp(el); });
+    }
+
+    /* ── المكتبة: مفضلة وترتيب ورفّ وأغلفة مولّدة ── */
+    let favs = new Set();
+    try { favs = new Set(JSON.parse(store.get("alsabri_favs") || "[]")); } catch {}
+    let favOnly = false, shelfView = false, sortMode = "default";
+    const hue = (s) => [...String(s || "")].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 360, 7);
+
+    const baseFiltered = getFilteredBooks;
+    getFilteredBooks = function () {
+      let list = baseFiltered();
+      if (favOnly) list = list.filter(b => favs.has(String(b.id)));
+      if (sortMode === "title") list = [...list].sort((a, b) => String(a.title).localeCompare(String(b.title), "ar"));
+      if (sortMode === "new") list = [...list].sort((a, b) => (Number(b.id) || 0) - (Number(a.id) || 0));
+      return list;
+    };
+
+    function genCover(book) {
+      const d = document.createElement("div");
+      d.className = "gen-cover"; d.style.setProperty("--h", hue(book.title));
+      d.innerHTML = `<span>❖</span><b>${escapeHtml(book.title)}</b><small>${escapeHtml(book.author || "أحمد محيميد السابري")}</small>`;
+      return d;
+    }
+
+    const baseRender = renderBooks;
+    renderBooks = function () {
+      baseRender();
+      const grid = $("#booksGrid"), list = getFilteredBooks();
+      grid.classList.toggle("as-shelf", shelfView && list.length > 0);
+      if (!list.length) return;
+      if (shelfView) {
+        grid.innerHTML = "";
+        const shelf = document.createElement("div");
+        shelf.className = "shelf";
+        list.forEach((book) => {
+          const b = document.createElement("button"), h = hue(book.title);
+          b.type = "button"; b.className = "spine"; b.textContent = book.title || "—"; b.title = book.title || "";
+          b.style.cssText = `--h:${h};--d:${h % 26};--w:${h % 17}`;
+          b.addEventListener("click", () => openBookDetails(book));
+          shelf.appendChild(b);
+        });
+        grid.appendChild(shelf);
+        return;
+      }
+      grid.querySelectorAll(".book-card").forEach((card, i) => {
+        const book = list[i], id = String(book.id), cover = card.querySelector(".book-cover-box");
+        const img = cover.querySelector("img");
+        if (!img) cover.prepend(genCover(book));
+        else img.addEventListener("error", () => img.replaceWith(genCover(book)));
+        const f = document.createElement("button");
+        f.type = "button"; f.className = "fav" + (favs.has(id) ? " on" : "");
+        f.textContent = favs.has(id) ? "♥" : "♡";
+        f.setAttribute("aria-label", "إضافة إلى المفضلة"); f.setAttribute("aria-pressed", favs.has(id));
+        f.addEventListener("click", () => {
+          const add = !favs.has(id);
+          add ? favs.add(id) : favs.delete(id);
+          store.set("alsabri_favs", JSON.stringify([...favs]));
+          f.classList.toggle("on", add); f.textContent = add ? "♥" : "♡"; f.setAttribute("aria-pressed", add);
+          if (!add && favOnly) renderBooks();
+        });
+        cover.appendChild(f);
+        card.insertAdjacentHTML("beforeend", `<span class="glare"></span>`);
+        card.addEventListener("pointermove", (e) => {
+          if (still || e.pointerType !== "mouse") return;
+          card.style.transitionDelay = "0ms";
+          const r = card.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+          card.style.setProperty("--ry", `${(x - 0.5) * 9}deg`); card.style.setProperty("--rx", `${(0.5 - y) * 7}deg`);
+          card.style.setProperty("--gx", `${x * 100}%`); card.style.setProperty("--gy", `${y * 100}%`);
+        });
+        card.addEventListener("pointerleave", () => { card.style.setProperty("--rx", "0deg"); card.style.setProperty("--ry", "0deg"); });
+      });
+    };
+
+    const baseCats = renderCategories;
+    renderCategories = function (books) { baseCats(books); updateStats(); };
+
+    $("#sortSelect").addEventListener("change", (e) => { sortMode = e.target.value; renderBooks(); });
+    $("#favBtn").addEventListener("click", (e) => {
+      favOnly = !favOnly; e.currentTarget.classList.toggle("active", favOnly); e.currentTarget.setAttribute("aria-pressed", favOnly); renderBooks();
+    });
+    $("#viewBtn").addEventListener("click", (e) => {
+      shelfView = !shelfView; e.currentTarget.textContent = shelfView ? "▦ عرض البطاقات" : "📚 عرض الرفّ"; renderBooks();
+    });
+    $("#luckyBtn").addEventListener("click", () => {
+      const list = getFilteredBooks();
+      if (!list.length) return toast("لا توجد كتب للاختيار منها حالياً.");
+      const book = list[Math.random() * list.length | 0];
+      toast(`اخترنا لك: ${book.title}`);
+      setTimeout(() => openBookDetails(book), 900);
+    });
+
+    /* ── روابط التواصل: social.json ليراها كل الزوار ── */
+    async function loadSharedSocial() {
+      if (store.get(SOCIAL_STORAGE_KEY)) return;
+      try {
+        const res = await fetch("social.json", { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (Array.isArray(data)) { socialLinks = data; renderSocialLinks(); }
+      } catch {}
+    }
+    $("#downloadSocialBtn").addEventListener("click", () => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(socialLinks, null, 4)], { type: "application/json" }));
+      a.download = "social.json"; a.click();
+    });
+
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeBookModal(); });
+
+
+    // ═════════ الإصدار الثالث: الساعة والمراسلة ═════════
+    (function clock() {
+      const svg = $("#clockSvg"), ar = (n) => Number(n).toLocaleString("ar-EG");
+      let face = `<circle cx="100" cy="100" r="96" fill="#fdf6e3" stroke="#c6922c" stroke-width="6"/>
+        <circle cx="100" cy="100" r="86" fill="none" stroke="#253561" stroke-width="1" stroke-dasharray="1 8"/>
+        <g fill="none" stroke="#c6922c" stroke-width=".8" opacity=".45">${[0, 30, 60].map(a => `<rect x="62" y="62" width="76" height="76" transform="rotate(${a} 100 100)"/>`).join("")}</g>`;
+      for (let i = 1; i <= 12; i++) {
+        const a = i * Math.PI / 6;
+        face += `<text x="${100 + 72 * Math.sin(a)}" y="${100 - 72 * Math.cos(a)}" text-anchor="middle" dominant-baseline="central" font-family="Amiri,serif" font-weight="700" font-size="17" fill="#141b33">${ar(i)}</text>`;
+      }
+      svg.innerHTML = face +
+        `<line id="hh" x1="100" y1="110" x2="100" y2="56" stroke="#141b33" stroke-width="6" stroke-linecap="round"/>
+         <line id="mh" x1="100" y1="114" x2="100" y2="36" stroke="#141b33" stroke-width="4" stroke-linecap="round"/>
+         <line id="sh" x1="100" y1="122" x2="100" y2="28" stroke="#b3202a" stroke-width="1.6"/>
+         <circle cx="100" cy="100" r="6" fill="#c6922c" stroke="#141b33" stroke-width="2"/>`;
+      const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+      const date = (loc, d) => { try { return new Intl.DateTimeFormat(loc, { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(d); } catch { return ""; } };
+      let day = "";
+      function tick() {
+        const d = new Date(), s = d.getSeconds(), m = d.getMinutes() + s / 60, h = d.getHours() % 12 + m / 60;
+        $("#hh").setAttribute("transform", `rotate(${h * 30} 100 100)`);
+        $("#mh").setAttribute("transform", `rotate(${m * 6} 100 100)`);
+        $("#sh").setAttribute("transform", `rotate(${s * 6} 100 100)`);
+        const t = d.toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+        $("#clockDigital").textContent = t;
+        $("#navClock").textContent = d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+        if (day !== d.toDateString()) {
+          day = d.toDateString();
+          $("#clockDate").textContent = date("ar-IQ", d);
+          $("#clockHijri").textContent = date("ar-SA-u-ca-islamic-umalqura", d).replace(/^[^،,]+[،,]\s*/, "");
+          $("#clockZone").textContent = zone.replace(/_/g, " ");
+          showSunTimes();
+        }
+      }
+      tick(); setInterval(tick, 500);
+      $("#geoBtn").addEventListener("click", () => {
+        if (!navigator.geolocation) return toast("المتصفح لا يدعم تحديد الموقع.");
+        navigator.geolocation.getCurrentPosition((p) => {
+          place = [p.coords.latitude, p.coords.longitude];
+          applySky(false); showSunTimes(); $("#geoBtn").textContent = "ضُبطت حسب موقعك ✓";
+        }, () => toast("لم يُسمح بتحديد الموقع، سنعتمد منطقتك الزمنية."), { timeout: 8000 });
+      });
+    })();
+
+    /* ── المراسلة إلى البريد عبر FormSubmit (لا يظهر العنوان للزائر) ── */
+    const FORM_TARGET = ["amk020amk", "gmail.com"].join("@");
+    $("#msgForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const form = e.target, btn = $("#sendBird"), f = Object.fromEntries(new FormData(form));
+      btn.disabled = true; btn.textContent = "جارٍ الإرسال...";
+      try {
+        const res = await fetch(`https://formsubmit.co/ajax/${FORM_TARGET}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            "الاسم": f.name, email: f.email, "الهاتف": f.phone || "—", "نوع الرسالة": f.topic,
+            "عنوان الرسالة": f.subject, "التفاصيل": f.message,
+            _subject: `✉️ ${f.topic} من ${f.name}: ${f.subject}`,
+            _replyto: f.email, _template: "table", _honey: f._honey
+          })
+        });
+        const out = await res.json();
+        if (!res.ok || String(out.success) !== "true") throw new Error(out.message || "send failed");
+        const r = btn.getBoundingClientRect();
+        form.reset(); form.hidden = true; $("#sentBox").hidden = false;
+      } catch (err) {
+        console.warn("FormSubmit:", err.message);
+        toast("تعذّر الإرسال الآن. رسالتك محفوظة في الحقول، أعد المحاولة بعد قليل.");
+      }
+      btn.disabled = false; btn.textContent = "✉️ إرسال الرسالة";
+    });
+    $("#againBtn").addEventListener("click", () => { $("#sentBox").hidden = true; $("#msgForm").hidden = false; });
+
+    /* ── أزرار الصعود والنزول تظهر مع أي تمرير ── */
+    (function elevator() {
+      const el = $(".side-elevator");
+      let timer = 0;
+      const show = () => {
+        el.classList.add("show"); clearTimeout(timer);
+        timer = setTimeout(() => { if (el.matches(":hover")) show(); else el.classList.remove("show"); }, innerWidth <= 880 ? 1100 : 2600);
+      };
+      for (const ev of ["scroll", "wheel", "touchmove"]) addEventListener(ev, show, { passive: true });
+      addEventListener("mousemove", (e) => { if (e.clientX > innerWidth - 70) show(); }, { passive: true });
+    })();
+
+    // ═════════ الإصدار السادس ═════════
+    /* ── الموقع يفتح دائماً من أوله ── */
+    const toTop = () => scrollTo({ top: 0, left: 0, behavior: "instant" });
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+    toTop();
+    addEventListener("pageshow", toTop);
+
+    /* ── ترتيب الهاتف ── */
+    (function phoneLayout() {
+      const mq = matchMedia("(max-width:880px)");
+      const dock = $(".dock"), clock = $("#navClock"), gear = $("#gearSettingsBtn");
+      const links = $("nav.nav-links"), aboutLink = $('nav.nav-links a[href="#about"]');
+      function arrange() {
+        gear.parentElement.insertBefore(dock, gear);
+        if (mq.matches) $(".brand-title-wrap").appendChild(clock);
+        else links.insertBefore(clock, aboutLink.nextSibling);
+      }
+      arrange();
+      mq.addEventListener("change", arrange);
+
+      const items = [...document.querySelectorAll(".bottom-nav a")];
+      const mark = () => {
+        let current = 0;
+        items.forEach((a, i) => {
+          const target = a.dataset.to && document.getElementById(a.dataset.to);
+          if (target && target.getBoundingClientRect().top < innerHeight * 0.45) current = i;
+        });
+        items.forEach((a, i) => a.classList.toggle("on", i === current));
+      };
+      addEventListener("scroll", mark, { passive: true });
+      items[0].addEventListener("click", (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: "smooth" }); });
+      mark();
+
+    })();
+
+    // ═════════ الإصدار السابع ═════════
+    /* ── تبويبات «عني» على الهاتف ── */
+    document.querySelectorAll(".about-tabs button").forEach((b) => b.addEventListener("click", () => {
+      $("#about").dataset.tab = b.dataset.t;
+      document.querySelectorAll(".about-tabs button").forEach((x) => x.setAttribute("aria-selected", x === b));
+      document.querySelectorAll("#about .reveal").forEach((el) => el.classList.add("in"));
+    }));
+
+    /* ── على الهاتف: ستة كتب ثم «عرض المزيد» ── */
+    let showAll = false;
+    const pagedRender = renderBooks;
+    renderBooks = function () {
+      pagedRender();
+      if (!matchMedia("(max-width:880px)").matches || shelfView || showAll) return;
+      const cards = [...document.querySelectorAll("#booksGrid .book-card")];
+      if (cards.length <= 6) return;
+      cards.slice(6).forEach((c) => c.hidden = true);
+      const more = document.createElement("button");
+      more.type = "button"; more.className = "btn btn-gold more-books"; more.textContent = `عرض بقية الكتب (${cards.length - 6})`;
+      more.addEventListener("click", () => { showAll = true; cards.forEach((c) => c.hidden = false); more.remove(); });
+      $("#booksGrid").appendChild(more);
+    };
+    matchMedia("(max-width:880px)").addEventListener("change", () => renderBooks());
+
+    /* ── سحب نافذة التفاصيل إلى الأسفل لإغلاقها ── */
+    (function sheetSwipe() {
+      const box = $("#modalBox");
+      let y0 = null, dy = 0;
+      box.addEventListener("touchstart", (e) => { y0 = box.scrollTop <= 0 && innerWidth <= 880 ? e.touches[0].clientY : null; dy = 0; }, { passive: true });
+      box.addEventListener("touchmove", (e) => { if (y0 === null) return; dy = e.touches[0].clientY - y0; box.style.translate = `0 ${Math.max(0, dy)}px`; }, { passive: true });
+      box.addEventListener("touchend", () => { box.style.translate = ""; if (y0 !== null && dy > 110) closeBookModal(); y0 = null; });
+    })();
+
+    // ═════════ الإصدار الثامن ═════════
+    /* ── لمسة على الصورة تنثر النجوم ── */
+    $(".classic-portrait-wrap").addEventListener("click", (e) => {
+      for (let i = 0; i < 36; i++) spark(e.clientX + rand(-60, 60), e.clientY + rand(-70, 70));
+    });
+    /* ── وميض ذهبي يتبع المؤشر على بطاقات الكتب ── */
+    if (matchMedia("(hover:hover)").matches) {
+      const grid = $("#booksGrid");
+      grid.addEventListener("pointermove", (e) => {
+        const c = e.target.closest(".book-card");
+        if (!c || grid.classList.contains("as-shelf") || still) return;
+        const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        c.style.setProperty("--mx", `${x * 100}%`); c.style.setProperty("--my", `${y * 100}%`);
+        c.style.transform = `perspective(900px) translateY(-6px) rotateY(${(x - 0.5) * 7}deg) rotateX(${(0.5 - y) * 5}deg)`;
+        c.onpointerleave = () => c.style.transform = "";
+      });
+    }
+
+    syncMotionBtn();
+    resize();
+    applySky(false);
+    frame(0);
+    requestAnimationFrame(loop);
+    playIntro();
+    loadLibrary().then(loadSharedSocial);
+  </script>
+</body>
+</html>
